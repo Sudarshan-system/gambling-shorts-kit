@@ -1,0 +1,14 @@
+{
+  "background": "#0B0B0E",
+  "text": "#FFFFFF",
+  "accent": "#F7C830",
+  "accent_2": "#22C55E",
+  "font_title": "Anton",
+  "font_body": "Montserrat",
+  "font_mono": "JetBrains Mono",
+  "caption_size": 56,
+  "caption_position": "bottom",
+  "sfx": [],
+  "music": false,
+  "max_hold": 3.0
+}
