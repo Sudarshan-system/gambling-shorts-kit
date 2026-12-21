@@ -2,4 +2,7 @@
 
 - Always read `brand/about_me/` before strategy, scripts or thumbnails.
 - Brand: read `brand/design.md` before any visual, thumbnail or edit.
-- Also read `brand/roobet_campaign.md`, `brand/sources/kick_streamers.md`, and `brand/assets/` before planning, clipping, or writing X captions for `@Betrocity`.
+- Also read `brand/roobet_campaign.md`, `brand/growth_playbook.md`, `brand/daily_schedule.md`, `brand/sources/kick_streamers.md`, and `brand/assets/` before planning, clipping, or writing X captions for `@Betrocity`.
+- Always display the creator/streamer name clearly inside every rendered video (per `brand/design.md`), as well as naming them in the X caption.
+- Cleanup after posting: whenever the creator confirms they finished posting a clip (e.g. "posted", "done posting"), record its filename/source ID in `brand/posted_log.md`, delete its raw source in `Raw Video/` and finished renders in `renders/`, and clear temporary `edit*` folders in scratch (`prep/roobet-logo-clean.png` stays reusable). Always check `brand/posted_log.md` before picking new clips so we never repeat footage, and protect any fresh clip newer than 24 hours during scheduled cleanups.
+- GitHub progress sync: whenever we finish clip edits, cleanup runs, or brand/schedule/script improvements, commit and push workspace changes to `origin/main` via `.agents/scripts/sync_github.ps1` (keeping video binaries, scratch, `share/`, and `history/` ignored).

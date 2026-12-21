@@ -8,8 +8,10 @@ Date: 2026-12-18
 - Creator chats in English and occasional Hinglish (`"link nahi diya tha"`), while public X copy uses casual X-native English `(unconfirmed: whether Hinglish hooks are ever wanted on X)`.
 
 ## Patterns & Phrases to Use
+- **Caption Formula:** `Hook + Result + Emotion + optional CTA` — keep under **2 lines**, include **`@Roobet`** on all Roobet clips, and use **2–4 hashtags max** (`#Roobet #CasinoWins #Blackjack #Slots`).
 - `"bro really..."`
-- `"$X -> $Y in 10 seconds on @Roobet"`
+- `"$6 spin turned into $39,294 with ZERO multis 💀"` / `"$X to $Y in 10 seconds on @Roobet"`
+- `"This $12 spin just ruined the house"`
 - Campaign examples (mandatory `@Roobet` tag in every caption):
   - `"[Streamer] just hit his biggest win on [game] on @Roobet!"`
   - `"the funniest thing happened to [streamer] when playing on @Roobet..."`
@@ -19,6 +21,7 @@ Date: 2026-12-18
 - Custom personal slang list beyond baseline X style: `(unconfirmed — no saved past captions provided yet; refine from live posts)`.
 
 ## Words & Lines to Never Use
+- **Prohibited gambling claims:** Never promise wins or use `"guaranteed"`, `"easy money"`, `"risk free"` — pure entertainment only; never target underage audiences.
 - Cut AI-sounding clichés: `"game-changer"`, `"unlock"`, `"let's dive in"`, `"Here's the part nobody talks about"`, `"Let's be real"`, `"In today's world"`.
-- Cut stacked one-word zingers, em-dash asides, corporate phrasing, hashtag spam, and excessive emojis.
+- Cut stacked one-word zingers, em-dash asides, corporate phrasing, hashtag spam (`> 4` tags), and excessive emojis.
 - Never mention or tag competing casino/crypto brands.

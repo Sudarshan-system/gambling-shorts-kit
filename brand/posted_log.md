@@ -1,0 +1,14 @@
+# Posted & Cleaned Clip History
+
+Tracks raw sources and rendered clips so we do not re-download or repeat clips under [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md).
+
+## Clip Log
+- `2026-12-19` | `video_2026-12-19_00-09-54.mp4` -> `xposed_gates_v01.mp4` | Xposed Gates of Olympus (`Drive`) | status: cleaned (`2026-12-20`)
+- `2026-12-19` | `Xposed102.mp4` -> `xposed_mental_v01.mp4`, `xposed_mental_v02.mp4` | Xposed Mental (`Drive`) | status: cleaned (`2026-12-20`)
+- `2026-12-20` | `KevinHartEvent1.mp4` -> `kevin_hart_blackjack_v01.mp4` | Xposed x Kevin Hart $500K Blackjack (`Drive`) | status: posted & cleaned (`2026-12-21`)
+- `2026-12-20` | `hutchmf_max_win.mp4` (`kick:clip_01M3MZCMF40ZTBY4MSB5TZTD3B`) -> `hutchmf_bonsai_v01.mp4` | HutchMF Bonsai Banzai $100K Max Win (`Kick`) | status: posted & cleaned (`2026-12-21`)
+- `2026-12-20 22:48` | auto-cleaned: Raw Video/video_2026-12-19_00-09-54.mp4 (20.4 MB, age 46.6h > 24h); Raw Video/Xposed102.mp4 (73 MB, age 27.5h > 24h); renders/xposed_gates_v01.mp4 (31.1 MB, age 46.4h > 24h); renders/xposed_mental_v01.mp4 (18.5 MB, age 27.5h > 24h); renders/xposed_mental_v02.mp4 (35.3 MB, age 27.3h > 24h)
+- `2026-12-21 12:09` | auto-cleaned: Raw Video/hutchmf_max_win.mp4 (73.9 MB, marked posted); Raw Video/KevinHartEvent1.mp4 (56.8 MB, marked posted); renders/hutchmf_bonsai_v01.mp4 (99.9 MB, marked posted); renders/kevin_hart_blackjack_v01.mp4 (54 MB, marked posted)
+- `2026-12-21` | `hutchmf_flys_max.mp4` (`kick:clip_01M3R5E2K2W0ZBCR75WVZ1YS53`) -> `hutchmf_flys_v01.mp4` | HutchMF Supersized $4 -> $49,380 (12,345x) Max Win (`Kick`) | status: posted & cleaned (`2026-12-21`)
+- `2026-12-21 20:46` | auto-cleaned: Raw Video/hutchmf_flys_max.mp4 (95.2 MB, marked posted); renders/hutchmf_flys_v01.mp4 (54.1 MB, marked posted)
+- `2026-12-21` | `x2pac_diamond_mole_max.mp4` (`kick:clip_01KQVHFWX4RF5RA23TA65SKDJ3`) -> `x2pac_diamond_mole_v01.mp4` | x2Pac_ThuGLorD Diamond Mole $3.60 -> $45,000 (12,500x) Max Win (`Kick`) | status: ready

@@ -3,10 +3,18 @@
 *.mkv
 *.avi
 *.webm
+*.wav
+*.mp3
+*.m4a
 Raw Video/*
 !Raw Video/.keep
 renders/*
 !renders/.keep
 videos/
+share/
+history/
+*.tmp
+*.log
+.env
 .DS_Store
 Thumbs.db

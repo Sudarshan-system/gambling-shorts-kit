@@ -4,10 +4,13 @@ Pre-configured workspace for editing high-retention **9:16 gambling shorts** for
 
 ## Included
 - `.agents/skills/` + `skills-lock.json` — `about-me`, `design-system`, `edit`, `script-and-audio`
-- `CLAUDE.md` — instructs the assistant to read `brand/about_me/`, `brand/design.md`, and campaign rules before every edit
-- `brand/design.md` & `brand/design.json` — locked 9:16 stacked layout (`#0B0B0E` bg, `#FFFFFF` text, `#F7C830` accent, `#22C55E` win highlight, 1-line captions above middle logo, ~90% height fill, facecam highlight roll-off + CAS sharpening, `max_hold: 3.0`)
+- `.agents/scripts/cleanup_clips.ps1` — deletes posted / `> 24h` clips and stale temporary scratch while protecting fresh (`< 24h`) edits
+- `.agents/scripts/sync_github.ps1` — safely syncs workspace improvements (`brand/`, scripts, skills, schedules, logs) to GitHub without large video binaries
+- `CLAUDE.md` — instructs the assistant to read `brand/about_me/`, `brand/design.md`, campaign rules, schedule, and logs before every edit
+- `brand/design.md` & `brand/design.json` — locked 9:16 stacked layout (`#0B0B0E` bg, `#FFFFFF` text, `#F7C830` accent, `#22C55E` win highlight, creator/streamer badge, centered yellow Roobet logo, `7–25s` target runtime)
 - `brand/about_me/` — creator workflow, voice, audience, and tracking notes
-- `brand/roobet_campaign.md` — Roobet X campaign rules, Drive link, and bio/caption guidelines
+- `brand/roobet_campaign.md` & `brand/growth_playbook.md` — Roobet X campaign compliance rules, growth routine, and caption guidelines
+- `brand/daily_schedule.md` & `brand/posted_log.md` — daily posting schedule and posted-clip deduplication log
 - `brand/sources/kick_streamers.md` — 162 approved Kick streamer links
 - `brand/assets/` — `roobet-logo.jpg` and reference profile screenshot
 

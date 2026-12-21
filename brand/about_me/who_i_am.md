@@ -3,13 +3,14 @@
 Date: 2026-12-18
 
 ## Background
-- Clipper who edits other creators' long-form content into short-form clips and posts them to earn ("general edit art for attracting more views each time").
+- Clipper (age **19**, born **2007** — adult 18+ for X, never target underage audiences) editing creators' long-form content into short-form clips to earn ("general edit art for attracting more views each time").
 - Previously clipped on a mobile phone; freshly expanding into X (Twitter) clipping.
-- Account: `Betrocity` (`@Betrocity` on X), joined December 2026 (`brand/assets/betrocity-x-profile.jpg`).
+- Account: `Betrocity` (`@Betrocity` on X), joined December 2026 (`brand/assets/betrocity-x-profile.jpg`), aiming for gold `"B"` PFP + banner `"Daily Casino Wins | Blackjack • Roulette • Big Moments"`.
 
 ## Current Projects
-- **Roobet Twitter/X Clipping Campaign (`@Betrocity`):** Clipping gambling gameplay and entertaining IRL Roobet moments (`brand/roobet_campaign.md`).
+- **Roobet Twitter/X Clipping Campaign (`@Betrocity`):** Clipping gambling gameplay and entertaining IRL Roobet moments (`brand/roobet_campaign.md`, `brand/growth_playbook.md`).
 - **Source Libraries:** Google Drive clip folder + 162 Kick streamer channels (`brand/sources/kick_streamers.md`) + Instagram IRL Roobet clips.
+- **Routine & Cadence:** First 14 days target **3–5 posts/day** (then 2–4/day) across peak windows (`11 AM–1 PM`, `6–9 PM`, `11 PM–1 AM`), batch-editing `5–7` clips when possible, spending `30–45 min/day` engaging genuinely, and reviewing X analytics every `7–10 days`.
 
 ## Goals (Numbers & Dates)
 - Hit **100K+ total views** and **1,000 followers** on X (`@Betrocity`) by **end of January 2027**, posting daily and hitting campaign video-view payout tiers.
