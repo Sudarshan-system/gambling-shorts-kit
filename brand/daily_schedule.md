@@ -22,10 +22,10 @@ Target Goal: **1,000 followers + 100K+ views** by **end of January 2027** (follo
 
 ## Weekly Rhythm & Analytics Loop
 - **Batch Days (`Every 2–3 days`):** Edit `5–7` tight `7–25s` clips in one session so daily posting takes under 15 minutes.
-- **Analytics Audit (`Every 7–10 days` — first check Dec 28–30):** Compare in X Analytics:
-  1. `9:16` stacked vs `16:9` horizontal completion & views
-  2. IRL / celebrity / meme vs classic slot/table wins
-  3. `7–25s` tight cuts vs `45s+` longer stories
+- **Analytics Audit (`Every 7–10 days` — first check Dec 28–30):** Compare in X Analytics across our `9:16` Shorts:
+  1. `9:16` Card-Table Zoom / Debate hooks vs standard `9:16` Stacked gameplay cuts
+  2. `9:16` IRL / celebrity / meme Shorts vs classic slot/table wins
+  3. `7–15s` rapid punch cuts vs `18–25s` story cuts
   Double down on top outliers and cut weak styles.
 
 ---

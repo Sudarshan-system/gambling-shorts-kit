@@ -1,7 +1,7 @@
 # `@Betrocity` Video Editing Templates
 
 Date: 2026-12-22
-Built around [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md), [growth_playbook.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/growth_playbook.md), and [design.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/design.md).
+Strict **`9:16` vertical Shorts (`1080×1920`) ONLY** — built around [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md), [growth_playbook.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/growth_playbook.md), and [design.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/design.md).
 
 ---
 
@@ -34,11 +34,6 @@ Built around [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editin
   - Opens mid-hand right on a crazy decision (`"WOULD YOU DOUBLE $120K HERE?!"` / `"WHY DID HE STAND?!"`), holds `0.8s` with card zoom on the hand, cuts rapidly to the bust or cashout, and trims cleanly back toward the opening line for loop/replay.
   - Pair with an X question caption (`@Roobet`) to pull replies into the thread.
 
-### 5. `16:9` Native Horizontal + Bold Hook Bar *(For Native All-in-One Clips & A/B Testing)*
-- **Structure (`10–25s`):**
-  - Preserves native `1920×1080` widescreen whenever the stream already displays facecam, game, and Roobet branding cleanly in one frame.
-  - Adds top-left `STREAMER:` badge, `0–3s` big title overlay, dynamic card/hit zoom-in, bottom-safe 1-line captions, and closing payout banner. Useful to benchmark against `9:16` in the Day 7–10 X Analytics audit.
-
-### 6. `9:16` Rapid Trio / Mini-Compilation *(Follow-Builder)*
+### 5. `9:16` Rapid Trio / Mini-Compilation *(Follow-Builder)*
 - **Structure (`15–25s`):**
-  - 3 back-to-back `5–7s` escalating moments (`#1` → `#2` → `#3` gold counter pill + `STREAMER:` update per cut) — great for rapid fails, near-misses, or quick blackjack steals with zero dead frames.
+  - 3 back-to-back `5–7s` escalating `9:16` moments (`#1` → `#2` → `#3` gold counter pill + `STREAMER:` update per cut) — great for rapid fails, near-misses, or quick blackjack steals with zero dead frames.

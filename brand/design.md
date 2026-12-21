@@ -26,10 +26,10 @@ Date: 2026-12-18
 - **Planned SFX:** `whoosh`, `pop`, `ding`, `hit`, `error` — voice/reaction always on top, one SFX at a time (0.35 s+ gap). *Currently empty (`sfx: []` in `design.json`) until royalty-free/owned files are placed in `sfx/`.*
 - **Pace:** Visual change, cut, punch-zoom, or meme beat every **1.5–2.5 s** (`max_hold: 3.0` s).
 
-## Formats (~50/50 Balance on X)
-- **9:16 Stacked Gameplay (Primary):** Facecam top, large yellow Roobet logo (`brand/assets/roobet-logo.jpg`) centered in the middle, game bottom.
-- **9:16 IRL / Comedy (Primary):** Full-frame IRL/meme clip with top `Anton` hook, safe-zone captions, and visible Roobet logo/badge (~50% of daily posts).
-- **16:9 Horizontal (Fallback):** Keep 16:9 only when source footage already shows facecam, game, and Roobet logo cleanly together.
+## Formats (~50/50 Balance on X — Strict 9:16 Vertical Shorts Only)
+- **9:16 Stacked Gameplay (`1080×1920`, Primary):** Facecam top, large yellow Roobet logo (`brand/assets/roobet-logo.jpg`) centered in the middle, game bottom (`Get-CardTableZoomFilter` on card games).
+- **9:16 IRL / Comedy (`1080×1920`, Primary):** Full-frame IRL/meme Shorts cut with top `Anton` / `Impact` hook, safe-zone captions, `STREAMER:` tag, and visible Roobet logo/badge (~50% of daily posts).
+- **Strict Format Lock:** Always convert horizontal `16:9` source clips into **`9:16` vertical Shorts (`1080×1920`)** — never output `16:9` horizontal videos.
 
 ## Never List
 - Never use flashy preset transitions (spins, glitches, star wipes), flashing strobes, or shaky cam.
@@ -45,3 +45,4 @@ Date: 2026-12-18
 - **2026-12-21 (Creator Name In Video):** Always show the **creator / streamer name visibly inside every video** (e.g., a crisp `#0B0B0E` badge `STREAMER: <Name>` in the clean corner of the facecam band at ~`MarginV=144` where it never covers the face, captions, or middle Roobet logo) so viewers always know who hit the win without impersonation.
 - **2026-12-22 (Centered Table Crop):** On live-dealer Blackjack (`KevinHartEvent*`), center the game crop strictly on the card table & hosts (`890×704` at `296,138` → `1080×854` at `y=980`) instead of widening leftward for edge balance text, so the table sits centered without partial corner UI fragments.
 - **2026-12-22 (Card-Table Action Zoom):** Whenever editing card-game videos (Blackjack, Baccarat, Poker, live-dealer tables), apply smooth ease-in → hold → ease-out zoom (`1.35x–1.50x` via `Get-CardTableZoomFilter` in `.agents/scripts/video_effects.ps1`, pre-upscaled `2x` `lanczos` + `cas=0.20`) centered on the cards whenever the dealer picks, flips, or arranges cards on the table, then smoothly zoom back out to `1.0x` for the full-table reaction and payout.
+- **2026-12-22 (Strict 9:16 Shorts Only):** Every video rendered for `@Betrocity` must be **`9:16` vertical Shorts (`1080×1920`)** only — never render or suggest `16:9` horizontal cuts.

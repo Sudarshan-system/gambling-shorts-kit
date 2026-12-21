@@ -18,7 +18,7 @@ Date: 2026-12-18
 ## Schedule & Campaign Guardrails
 - Goal is daily X posting (`up to 15–20 spaced videos/day` allowed; starting daily batch count `(unconfirmed)`).
 - Balance account mix ~50/50 between IRL/funny Roobet clips and classic gameplay/win clips.
-- Format: keep 16:9 if facecam, game, and logo are already visible; for 9:16 vertical, stack facecam top + game bottom + large yellow Roobet logo in the middle.
+- Format: **strictly `9:16` vertical Shorts (`1080×1920`) only** (never `16:9` horizontal) — stack facecam top + game bottom + large yellow Roobet logo in the middle for gameplay, or full-frame `9:16` for IRL/comedy.
 - Never: quote/reply with alt accounts, steal other clippers' edits, spam/cycle clips at once, disable comments, bot views, or promote competing casino/crypto brands.
 
 ## What "Done" Means `(unconfirmed)`
