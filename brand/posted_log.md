@@ -12,4 +12,4 @@ Tracks raw sources and rendered clips so we do not re-download or repeat clips u
 - `2026-12-21` | `hutchmf_flys_max.mp4` (`kick:clip_01M3R5E2K2W0ZBCR75WVZ1YS53`) -> `hutchmf_flys_v01.mp4` | HutchMF Supersized $4 -> $49,380 (12,345x) Max Win (`Kick`) | status: posted & cleaned (`2026-12-21`)
 - `2026-12-21 20:46` | auto-cleaned: Raw Video/hutchmf_flys_max.mp4 (95.2 MB, marked posted); renders/hutchmf_flys_v01.mp4 (54.1 MB, marked posted)
 - `2026-12-21` | `x2pac_diamond_mole_max.mp4` (`kick:clip_01KQVHFWX4RF5RA23TA65SKDJ3`) -> `x2pac_diamond_mole_v01.mp4` | x2Pac_ThuGLorD Diamond Mole $3.60 -> $45,000 (12,500x) Max Win (`Kick`) | status: ready
-- `2026-12-22` | `KevinHartEvent3.mp4` (`drive:1piG84plRW0sfpxwA-MFCQv7-Pvf5Qoec`) -> `xposed_kevin_hart_exposed_v01.mp4` | Xposed x Kevin Hart Exposed Dealer Card $120K -> $240,000 Blackjack (`Drive`) | status: ready
+- `2026-12-22` | `KevinHartEvent3.mp4` (`drive:1piG84plRW0sfpxwA-MFCQv7-Pvf5Qoec`) -> `xposed_kevin_hart_exposed_v02.mp4` | Xposed x Kevin Hart Exposed Dealer Card $120K -> $240,000 Blackjack (`Drive`) | status: ready
