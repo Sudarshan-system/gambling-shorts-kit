@@ -30,13 +30,11 @@ Target Goal: **1,000 followers + 100K+ views** by **end of January 2027** (follo
 
 ---
 
-## Today's Schedule — Monday, Dec 21, 2026 (Updated `8:45 PM IST`)
-- [x] **`~8:45 PM` | Post #1 Posted (Classic Max Win) + Engage (`15m`):** `hutchmf_flys_v01.mp4` posted & cleaned (`1.24 GB` freed). Spend `15 min` leaving genuine comments on `@Roobet` & casino/streamer threads right now while your post is fresh.
-- [x] **`11:00 – 11:30 PM` | Post #2 Tonight (`11:15 PM` Target):** Rendered & verified [`x2pac_diamond_mole_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/x2pac_diamond_mole_v01.mp4) (`23.9s`, `9:16`, `22.4 MB`). Post around **`11:15 PM IST`** (`~2.5h` after `8:45 PM`), leave genuine comments on trending casino/streamer posts (`10–15m`), then tell me `"posted"` for cleanup *(note: tomorrow morning we should post an IRL/funny Roobet clip first to balance 50/50 against tonight's 2 slot bangers)*.
+## Completed Days — Mon Dec 21 & Tue Dec 22, 2026
+- [x] **Dec 21 Posts #1–#2 (`hutchmf_flys_v01.mp4`, `x2pac_diamond_mole_v01.mp4`):** Both posted & cleaned (`posted_log.md`).
+- [x] **Dec 22 Posts #1–#3 (`xposed_kevin_hart_exposed_v02.mp4`, `zias_blou_3k_roast_v01.mp4`, `xposed_drake_1m2_reaction_v01.mp4`):** All three posted & cleaned on `2026-12-23` (`1,442.6 MB` freed).
 
-### Tomorrow — Tuesday, Dec 22, 2026 (`3–4` Spaced Posts)
-- [x] **`11:00 AM – 1:00 PM` | Post #1 (`11:30 AM IST` Target) + `15m` Engagement:** Rendered & verified [`xposed_kevin_hart_exposed_v02.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/xposed_kevin_hart_exposed_v02.mp4) (`22.1s`, `9:16`, `23.4 MB` — centered Blackjack table, funny/celebrity Xposed x Kevin Hart exposed-card win to balance 50/50). Post around **`11:30 AM IST`**, then spend `15m` engaging on `@Roobet` & casino posts and say `"posted"` for cleanup.
-- [ ] **`3:00 – 4:15 PM` | Batch Edit `3–5` Tight `7–25s` Clips** (`50/50` IRL vs classic wins)
-- [ ] **`6:15 PM` | Post #2 + `15m` Engagement**
-- [x] **`8:30 PM` | Post #3 + `15m` Engagement:** Rendered & verified [`zias_blou_3k_roast_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/zias_blou_3k_roast_v01.mp4) (`21.1s`, `9:16`, `24.0 MB` — IRL comedy collab Zias & B Lou roasting Rydurz over a `$3,000` buy before `$3,628.50` comeback on Roobet's Duck Hunters). Post at **`8:30 PM IST`**, engage `15m` on `@Roobet` & casino posts, and say `"posted"` for auto-cleanup.
-- [x] **`11:15 PM` | Post #4 (Late-Night Banger):** Rendered & verified [`xposed_drake_1m2_reaction_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/xposed_drake_1m2_reaction_v01.mp4) (`19.98s`, `9:16`, `16.2 MB`, `1080p60` source — Xposed x Kevin Hart x Drake `CA$ 1,208,000.00` win using **Reaction Hero Takeover** with escalating punch-ins, `Get-CardTableZoomFilter`, `BANG!!` flash/shake, whoosh/sub-bass SFX, and bounce captions). Post around **`11:15 PM IST`**, then reply `"posted"` for auto-cleanup.
+### Today — Wednesday, Dec 23, 2026 (`Cold-Start Reply Push`: `1–3` Posts + `15–20` Quality Replies)
+- [ ] **Morning Reply Block (`11:00 AM – 12:00 PM IST`):** Drop `6–8` witty/specific human replies on `@Roobet`, `@Xposed`, `@Cabrzy`, and live casino highlight posts (`Xposed Roobet filter:videos`) + post **Clip #1** (`IRL / Comedy Roobet`, `@Roobet` in caption, zero links inside tweet).
+- [ ] **`3:00 – 4:15 PM` | Batch Edit `2–3` Reaction-Hero `9:16` Shorts** (`1080p60` Drive clips, `50/50` IRL vs classic wins, `>=70%` human reaction).
+- [ ] **Evening Posts (`6:15 PM` & `8:30 PM` or `11:15 PM`) + `10+` Genuine Replies:** Spend `30–45 min` replying with real commentary (never `"🔥"` / `"nice win"` and never spamming/quoting your own videos) to build early X network signal over weeks `1–3`.
