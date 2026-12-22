@@ -38,5 +38,5 @@ Target Goal: **1,000 followers + 100K+ views** by **end of January 2027** (follo
 - [x] **`11:00 AM – 1:00 PM` | Post #1 (`11:30 AM IST` Target) + `15m` Engagement:** Rendered & verified [`xposed_kevin_hart_exposed_v02.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/xposed_kevin_hart_exposed_v02.mp4) (`22.1s`, `9:16`, `23.4 MB` — centered Blackjack table, funny/celebrity Xposed x Kevin Hart exposed-card win to balance 50/50). Post around **`11:30 AM IST`**, then spend `15m` engaging on `@Roobet` & casino posts and say `"posted"` for cleanup.
 - [ ] **`3:00 – 4:15 PM` | Batch Edit `3–5` Tight `7–25s` Clips** (`50/50` IRL vs classic wins)
 - [ ] **`6:15 PM` | Post #2 + `15m` Engagement**
-- [ ] **`8:30 PM` | Post #3 + `15m` Engagement**
+- [x] **`8:30 PM` | Post #3 + `15m` Engagement:** Rendered & verified [`zias_blou_3k_roast_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/zias_blou_3k_roast_v01.mp4) (`21.1s`, `9:16`, `24.0 MB` — IRL comedy collab Zias & B Lou roasting Rydurz over a `$3,000` buy before `$3,628.50` comeback on Roobet's Duck Hunters). Post at **`8:30 PM IST`**, engage `15m` on `@Roobet` & casino posts, and say `"posted"` for auto-cleanup.
 - [ ] **`11:15 PM` | Post #4 (Late-Night Banger)**
