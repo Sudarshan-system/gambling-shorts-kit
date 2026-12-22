@@ -37,3 +37,12 @@ Strict **`9:16` vertical Shorts (`1080×1920`) ONLY** — built around [roobet_c
 ### 5. `9:16` Rapid Trio / Mini-Compilation *(Follow-Builder)*
 - **Structure (`15–25s`):**
   - 3 back-to-back `5–7s` escalating `9:16` moments (`#1` → `#2` → `#3` gold counter pill + `STREAMER:` update per cut) — great for rapid fails, near-misses, or quick blackjack steals with zero dead frames.
+
+### 6. Reaction Hero Takeover (`70%+ Pure Reaction` — Human Clipper Upgrade)
+- Modeled after top viral Adin / Kai / Xposed short-form clippers (`2026-12-22` benchmark):
+  1. **Tight Setup + Card/Slot Reveal (`0–40%`):** Open cleanly with celebrity/big-bet hook (`2–4s`), cut dead breaths out (`silencedetect`), push smoothly into the winning card/spin using `Get-CardTableZoomFilter` so the payout banner (`CA$ 1,208,000.00`) lands clearly.
+  2. **Hero Takeover Switch:** Right after the win banner fades, switch to a reaction-first `9:16` stacked close-up — top `~684 px` expanded facecam with **3 escalating step punch-ins (`+12% → +18% → +25%`)**, bottom `~700 px` close-up on co-host/celebrity reaction (removing dead countdown/bet chips), plus a crisp green payout pill (`+ CA$ ... WON`).
+  3. **Human Polish Layer:**
+     - **Impact SFX (`-16 dB` under voice):** Airy whooshes on transitions + sub-bass impact drops (`82Hz → 32Hz`) locked to the win pop and final peak scream.
+     - **2-Frame Impact Flash & Shake:** Micro white brightness pulse (`0.06s`) + damped `±10px` shake (`sin/exp`) on the loudest exclamation (`BANG!!`).
+     - **Bounce Captions:** Short `1–4` word Hormozi-style pop lines with `\fscx118\fscy118 → 100` micro-bounce and yellow/green highlight words.
