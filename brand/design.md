@@ -18,8 +18,8 @@ Date: 2026-12-18
 - **Big Text Style:** **Thick black outline** with subtle hard drop shadow so titles stay 100% readable over flashy slot gameplay and IRL footage.
 
 ## Cover Frames (Thumbnails) & Captions
-- **Cover / Frame 1:** Streamer facecam visible with a **3–4 word max** `Anton` hook (`#FFFFFF` + `#F7C830`) to stop silent X autoplay.
-- **Captions:** **ON** · **1-line (2–4 words per beat)** · **word-by-word `#F7C830` highlight** · placed around **~65% height** (above the bottom 30% player bar safe zone so X controls and the middle Roobet logo stay clear).
+- **Cover / Frame 1:** Full-bleed streamer facecam + full-bleed gameplay from Frame 1 (let the X tweet caption carry the big hook text instead of giant black letterbox bars; optional brief compact floating pop on the hit moment only).
+- **Captions:** **ON** · **1-line (1–4 words per beat)** · **word-by-word `#F7C830` / `#22C55E` highlight** · placed right below the compact floating Roobet logo near the lower facecam edge (`y ≈ 700..760` on `1080×1920`, just above the seam so neither face, logo, gameplay, nor X controls are covered).
 
 ## Sound & Pace
 - **Music:** `false` by default on gameplay clips (keep streamer + slot audio clean; optional low-volume hype/comedy bed only on silent IRL/meme cuts).
@@ -27,8 +27,8 @@ Date: 2026-12-18
 - **Pace:** Visual change, cut, punch-zoom, or meme beat every **1.5–2.5 s** (`max_hold: 3.0` s).
 
 ## Formats (~50/50 Balance on X — Strict 9:16 Vertical Shorts Only)
-- **9:16 Stacked Gameplay (`1080×1920`, Primary):** Facecam top, large yellow Roobet logo (`brand/assets/roobet-logo.jpg`) centered in the middle, game bottom (`Get-CardTableZoomFilter` on card games).
-- **9:16 IRL / Comedy (`1080×1920`, Primary):** Full-frame IRL/meme Shorts cut with top `Anton` / `Impact` hook, safe-zone captions, `STREAMER:` tag, and visible Roobet logo/badge (~50% of daily posts).
+- **9:16 Full-Bleed Stacked Gameplay (`1080×1920`, Primary — `@GambleGlimpseX` / `@RoobetUpdates` Style):** Top `~40%` (`y=0..768`) full-bleed facecam meeting bottom `~60%` (`y=768..1920`) full-bleed gameplay directly at the seam (zero giant top/middle/bottom black bars), with a **compact floating yellow Roobet logo (`~260–300px` wide with subtle drop shadow)** centered just above or across the seam and 1-line captions right beneath it (`Get-CardTableZoomFilter` on card games).
+- **9:16 IRL / Comedy (`1080×1920`, Primary):** Full-frame IRL/meme Shorts cut with compact `STREAMER:` tag, clean safe-zone captions (`~65%` height, clear of bottom 30% X player bar), and a compact floating yellow Roobet logo badge (~50% of daily posts).
 - **Strict Format Lock:** Always convert horizontal `16:9` source clips into **`9:16` vertical Shorts (`1080×1920`)** — never output `16:9` horizontal videos.
 
 ## Never List
@@ -46,3 +46,4 @@ Date: 2026-12-18
 - **2026-12-22 (Centered Table Crop):** On live-dealer Blackjack (`KevinHartEvent*`), center the game crop strictly on the card table & hosts (`890×704` at `296,138` → `1080×854` at `y=980`) instead of widening leftward for edge balance text, so the table sits centered without partial corner UI fragments.
 - **2026-12-22 (Card-Table Action Zoom):** Whenever editing card-game videos (Blackjack, Baccarat, Poker, live-dealer tables), apply smooth ease-in → hold → ease-out zoom (`1.35x–1.50x` via `Get-CardTableZoomFilter` in `.agents/scripts/video_effects.ps1`, pre-upscaled `2x` `lanczos` + `cas=0.20`) centered on the cards whenever the dealer picks, flips, or arranges cards on the table, then smoothly zoom back out to `1.0x` for the full-table reaction and payout.
 - **2026-12-22 (Strict 9:16 Shorts Only):** Every video rendered for `@Betrocity` must be **`9:16` vertical Shorts (`1080×1920`)** only — never render or suggest `16:9` horizontal cuts.
+- **2026-12-23 (Full-Bleed Big-Channel Stack & Compact Floating Logo — Supersedes Black Divider Bars):** Based on `@GambleGlimpseX` and `@RoobetUpdates` reference posts, never shrink gameplay/facecam inside giant top/middle/bottom black bars or give the Roobet logo a huge empty divider band. Fill `100%` of `1080×1920` edge-to-edge: top `~40%` (`y=0..768`) full-bleed facecam meeting bottom `~60%` (`y=768..1920`) tightly-cropped full-bleed gameplay directly at the seam (or `~45%/55%` on Reaction Hero Takeover). Float `roobet-logo-clean.png` compactly (`~260–300px` wide with soft shadow) over the lower facecam just above/on the seam (`y ≈ 620..700`), with 1-line bounce captions right underneath above the seam (`y ≈ 705..760`), compact `STREAMER: <Name>` pill top-left (`y ≈ 24`), and keep big multi-word hooks in the X tweet caption instead of black header bars.

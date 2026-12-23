@@ -4,7 +4,7 @@ Date: 2026-12-18
 
 ## Reference & Benchmark Accounts
 - **Roobet Official** (`@Roobet` on X) — *short / IRL / brand reference* — Monitor official IRL clips, tone, and campaign-safe framing to balance 50/50 with gameplay wins.
-- **Rival X Gambling Clipping Pages** — *short (X video)* — `(unconfirmed: specific @handles TBD; add top-performing Roobet/Stake X clippers as we scout outlier hooks and 16:9 vs 9:16 retention)`.
+- **Rival X Gambling Clipping Pages** — *short (X video)* — **`@GambleGlimpseX`** (34K+ viral clip benchmark: full-bleed `40/60` facecam-over-game `9:16` stack, compact `~280px` floating yellow Roobet logo over lower facecam edge, 1-line punchy captions right beneath it above the seam, big all-caps hook in X tweet text) and **`@RoobetUpdates`** (clean full-bleed `42/58` stack with compact Roobet logo centered right on the seam).
 
 ## Priority Source Channels (Long VODs -> Short Clips)
 Full approved roster of 162 Kick channels is stored in `brand/sources/kick_streamers.md`. Watch for big-multiplier wins, crashes, bonus buys, and chaotic IRL/stream moments across:
