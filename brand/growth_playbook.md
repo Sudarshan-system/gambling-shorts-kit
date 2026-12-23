@@ -25,7 +25,7 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
 3. Crazy near-misses or *"how is this possible"* moments
 4. Short over-the-top player reaction clips
 
-- **Ideal Length for X:** **`7–25 seconds`** (go longer only if the payoff story truly justifies it).
+- **Ideal Length for X:** **`11–25 seconds`** (strictly **`> 10s`** to satisfy `MinVideoDurationMs = 10_000` for `vqv_eligible` in `xai-org/x-algorithm`, keeping completion rate high; go longer only if the payoff story truly justifies it).
 - **2–3s Hook Rule:** A clear `"wow"` moment / stake / curiosity spike MUST hit inside the **first 2–3 seconds**.
 
 ## 4. Editing Formula
@@ -43,7 +43,7 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
   - `"This $12 spin just ruined the house on @Roobet 🔥 #Roobet #CasinoWins"`
 
 ## 6. Posting Schedule & Cadence
-- **First 14 days:** `3–5` posts/day (spaced out — up to 15–20/day max per Roobet campaign, ~50/50 IRL vs classic gameplay).
+- **First 14 days:** `3–4` posts/day **spaced `>= 2–3 hours` apart** (so each clears the 2h `AuthorColdStart` window and avoids `AuthorDiversity` decay dropping post #2 to `62.5%`). Up to 15–20/day max per Roobet campaign, ~50/50 IRL vs classic gameplay.
 - **After day 14:** `2–4` posts/day sustainable.
 - **Target posting windows:** `11:00 AM – 1:00 PM`, `6:00 PM – 9:00 PM`, `11:00 PM – 1:00 AM` (always post at least 1 clip in the evening).
 
