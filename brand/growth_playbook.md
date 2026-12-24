@@ -36,25 +36,24 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
 - End with `"Follow for more"` or a sharp, clean cut.
 
 ## 5. X Caption Formula & Premium Overrides (`Dec 24–31 Week Active`)
-- **Formula:** `Hook + Result + Emotion + optional reply hook` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"`, raw/casual, always including **`@Roobet`** and **`0` external links**.
+- **Formula:** `Varied Hook + Real Moment/Stakes + End Question` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"`, always **`@Roobet`**, **`0–1` hashtag max** (`0` preferred), **`0` external links**, **no `"bro... 💀"` repetition**, and spell-check streamer names (`Xposed`, never `"expose"`).
 - **Premium Perks to Use Now:**
   - **1-Hour Edit Window (`5 edits`):** Immediately patch any typo or game-title mismatch within the first hour.
-  - **Reply Boost Sprint (`+` Permanent `user-cred-v2` Growth):** Prioritize `15–20` original human replies/day under `@Roobet`, `@Xposed`, and trending *Mission Uncrossable 2* posts while replies rank near the top.
+  - **Reply Boost Sprint (`+` Permanent `user-cred-v2` Growth):** Drop **`15–25` original, spell-checked replies/day** within 1h on `@Roobet`, `@Xposed`, `@AdinReports`, `@JJChizzy`, `@circusap`, `@streamrushh`, and `@GambleGlimpseX`, follow `20–30` niche accounts/week, and always reply back to commenters on your own clips.
   - **Native `1080p` + Media Studio (`pro.x.com`):** Upload `1080×1920` H.264 High@L4.1 (`8–12 Mbps` target, `AAC 320 kbps 48kHz`, `bt709`), optionally pairing a clean `1080×1920` cover frame & native scheduling (`>= 2h` apart).
   - **Analytics Audit:** Review Premium impressions/video metrics after every `2h` cold-start window (`7200s`).
 - **Examples:**
-  - `"told xposed 'you die on 72' and he still risked C$48,000 on @Roobet 😭💀"`
-  - `"Bro really hit $500k while Kevin Hart is sitting right there on @Roobet 😭"`
-  - `"This $12 spin just ruined the house on @Roobet 🔥"`
+  - `"Would you have cashed C$48,000 here or clicked one more lane on @Roobet?"`
+  - `"Kevin Hart watching Xposed push a $500,000 double down live on @Roobet — fold or ride?"`
+  - `"$6 to $39,294 in 10 seconds with zero multis — how does that happen on @Roobet?"`
 
 ## 6. Posting Schedule & Cadence
-- **First 14 days:** `3–4` posts/day **spaced `>= 2–3 hours` apart** (schedule natively via X Premium if away during peak windows so each clears the 2h `AuthorColdStart` test without `AuthorDiversity` decay). Up to 15–20/day max per Roobet campaign, ~50/50 IRL vs classic gameplay.
-- **After day 14:** `2–4` posts/day sustainable.
-- **Target posting windows:** `11:00 AM – 1:00 PM`, `6:00 PM – 9:00 PM`, `11:00 PM – 1:00 AM` (always post at least 1 clip in the evening).
+- **Daily Target (`Dec 24 onward`):** **`2–3` unique clips/day** **spaced `>= 2–3 hours` apart** (never duplicate a win!). No bare promo/giveaway reposts — quote-post clips with commentary instead.
+- **Target audience windows (X Analytics Active Times):** Primary peak cluster **`7:30 PM – 11:30 PM IST`**, secondary **`4:00 – 5:00 PM IST`** (avoid dead `1–6 AM IST` windows).
 
-## 7. Daily Growth & Engagement Routine (90–120m total)
-- Pick `3–5` strong clips → batch edit `5–7` clips per session when possible (`15–25m`/clip) to prevent burnout → write tight `<2`-line captions → space uploads → spend **`30–45 min` daily** leaving genuine comments on big casino/streamer posts (never spam or alt-farm).
-- Review **X Analytics every 7–10 days** to double down on top-performing formats/hooks.
+## 7. Daily Growth & Engagement Routine (`60–90m` total)
+- Pick `2–3` high-ceiling unposted clips (`>= 8/10` reaction/stakes/celebrity/trending) → cut tight `11–25s` GPU-upscaled `9:16` edits → write varied question-ended captions → space uploads into peak windows → drop **`15–25` early niche replies** + reply back to every comment on your own posts.
+- Run a **weekly "Top 3 wins of the week" recap/poll** and review X Analytics on Dec 31 vs `2–9` impression baseline.
 
 ## 8. Safety, Age & Monetization Reality
 - **Strict claim bans:** Pure entertainment only — **never** promise wins or write `"guaranteed"`, `"easy money"`, or `"risk free"`.

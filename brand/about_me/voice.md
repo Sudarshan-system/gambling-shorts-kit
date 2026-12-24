@@ -8,20 +8,19 @@ Date: 2026-12-18
 - Creator chats in English and occasional Hinglish (`"link nahi diya tha"`), while public X copy uses casual X-native English `(unconfirmed: whether Hinglish hooks are ever wanted on X)`.
 
 ## Patterns & Phrases to Use
-- **Caption Formula:** `Hook + Result + Emotion + optional reply trigger` — on Premium, stay under **1–2 mobile lines (`~80–220` chars)** before `"Show more"` (only use up to `~300–400` chars when a crazy twist needs setup), always include **`@Roobet`**, put **0 external links**, and never repeat copypasta phrasing across posts (`0–2` hashtags max; none needed when `@Roobet` + keywords read cleaner).
-- `"bro really..."`
-- `"$6 spin turned into $39,294 with ZERO multis 💀"` / `"$X to $Y in 10 seconds on @Roobet"`
-- `"This $12 spin just ruined the house"`
-- Campaign examples (mandatory `@Roobet` tag in every caption):
-  - `"[Streamer] just hit his biggest win on [game] on @Roobet!"`
-  - `"the funniest thing happened to [streamer] when playing on @Roobet..."`
+- **Caption Formula:** `Varied Hook + Real Moment/Stakes + Reply Question` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"` (never repeat identical templates), always include **`@Roobet`**, put **0 external links**, use **`0–1` hashtag max** (`0` preferred), end with a natural discussion **question** (`"Would you have doubled here?"`) to drive replies, and always spell-check streamer names (`Xposed`, never `"expose"`).
+- **Hook Angles to Rotate (Zero Repetition):**
+  1. Stakes-first: `"$6 to $39,294 in 10 seconds with zero multis — how does that happen on @Roobet?"`
+  2. Decision / Debate Question: `"Would you have cashed C$48,000 here or clicked one more lane on @Roobet?"`
+  3. Celebrity / Table Shock: `"Kevin Hart watching Xposed push a $500,000 double down live on @Roobet — fold or ride?"`
 - Game-question comment replies:
   - `"Find the game on Roobet"`
   - `"[Game] is on Roobet"`
-- Custom personal slang list beyond baseline X style: `(unconfirmed — no saved past captions provided yet; refine from live posts)`.
+- Custom personal slang list beyond baseline X style: `(casual X-native English; avoid repeating single-format openers)`.
 
 ## Words & Lines to Never Use
+- **Banned Repeated Template (`BBQDuplicateTextProd` / `COPYPASTA_SPAM` Trigger):** Never open with `"bro really..."` / `"bro..."` + `💀` (used on 8/12 early clips — impressions dropped to 2–9), and never paste `2–4` hashtag blocks.
 - **Prohibited gambling claims:** Never promise wins or use `"guaranteed"`, `"easy money"`, `"risk free"` — pure entertainment only; never target underage audiences.
 - Cut AI-sounding clichés: `"game-changer"`, `"unlock"`, `"let's dive in"`, `"Here's the part nobody talks about"`, `"Let's be real"`, `"In today's world"`.
-- Cut stacked one-word zingers, em-dash asides, corporate phrasing, hashtag spam (`> 4` tags), and excessive emojis.
+- Cut stacked one-word zingers, em-dash asides, corporate phrasing, hashtag spam (`> 1` tag), spelling errors on creator handles (`expose` instead of `Xposed`), and bare brand-ad reposts.
 - Never mention or tag competing casino/crypto brands.
