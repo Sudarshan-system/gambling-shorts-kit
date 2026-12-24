@@ -90,8 +90,8 @@ Verified against X Premium specs and `xai-org/x-algorithm` (`BLUE_BADGE_SUBSCRIP
    - Spend the 7 days dropping **`15–25` original, spell-checked replies/day** within the first hour of niche posts (joke, hot take, or question — NEVER sloppy `"it will be fun"` or misspelled `"expose"`), follow `20–30` niche accounts/week, AND always reply back to commenters on your own clips (`+15.0` mutual follow boost + permanent `user-cred-v2` growth).
 2. **Use the 1-Hour Edit Window (`Up to 5 Edits`) & Never Duplicate Clips:**
    - Immediately fix any caption/game mismatch or typo within 1 hour of posting. Never re-upload the same clip twice (verified live audit: posting the `$47,250` Snoop win twice 17.5h apart dropped impressions to `6` and `2`), and never repeat `"bro... 💀"` openers across posts (**ban `"bro..."` + `💀`**; use **`0–1` hashtag max** + end with a genuine discussion **question**).
-3. **Clean Profile & Feed Signal (No Bare Promo Reposts):**
-   - Pin your **"Best of Betrocity"** showcase thread, remove defensive disclaimers / unverified promo-bot referral flags or unposted game claims from bio, and never bare-repost brand ads/giveaways (`quote-post` clips with commentary if sharing).
+3. **Clean Profile & Feed Signal (Obeying `roobet_campaign.md` Non-Negotiables):**
+   - Keep **`@Roobet`**, **`https://roobet.com/?ref=glimpsex`**, and **`not impersonating anyone`** in the X bio (mandatory campaign requirements — NEVER remove them). Drop unposted game claims (`Roulette`), pin your **"Best of Betrocity"** showcase thread, and never bare-repost brand ads/giveaways (`quote-post` clips with commentary if sharing).
 4. **Match Audience Active Hours (`7:30–11:30 PM IST` Cluster):**
    - Post `2–3` unique clips/day strictly in active audience windows (`~4:30 PM`, `7:30–9:00 PM`, `10:30–11:30 PM IST`, spaced `>= 2h` apart) — never in dead `1–6 AM IST` windows.
 5. **1080p Native Video Output & Media Studio Covers:**
