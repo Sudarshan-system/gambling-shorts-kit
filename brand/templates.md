@@ -1,7 +1,7 @@
 # `@Betrocity` Video Editing Templates
 
 Date: 2026-12-22
-Strict **`9:16` vertical Shorts (`1080×1920`) ONLY** — built around [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md), [growth_playbook.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/growth_playbook.md), and [design.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/design.md).
+**Both `16:9` horizontal and `9:16` vertical supported** (updated 2026-12-24) — built around [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md), [growth_playbook.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/growth_playbook.md), and [design.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/design.md).
 
 ---
 
@@ -9,18 +9,18 @@ Strict **`9:16` vertical Shorts (`1080×1920`) ONLY** — built around [roobet_c
 
 ### 1. `9:16` Full-Bleed Card-Table Action Zoom *(Best for Blackjack / Baccarat / Live Dealer)*
 - **Structure (`7–25s`, edge-to-edge `@GambleGlimpseX` style):**
-  1. **Full-Bleed Facecam (`y=0..768`, top `40%`):** Edge-to-edge facecam + compact `STREAMER: <Name>` pill top-left (`y=24`) + compact floating yellow `ROOBET` logo (`~260–300px` wide w/ soft shadow at `y≈625..695`) + 1-line `#F7C830` bounce captions right beneath (`y≈705..760`). *(Let the X tweet caption carry the big text hook instead of adding black header bars.)*
+  1. **Full-Bleed Facecam (`y=0..768`, top `40%`):** Edge-to-edge facecam + compact `STREAMER: <Name>` pill top-left (`y=24`) + big, clearly visible centered yellow `ROOBET` logo (`~420–500px` wide, `~40–45%` of frame width, w/ soft shadow, centered at the seam) + 1-line `#F7C830` bounce captions right beneath (`y≈705..760`). *(Let the X tweet caption carry the big text hook instead of adding black header bars.)*
   2. **Full-Bleed Table Viewport (`y=768..1920`, bottom `60%`):** Meets the facecam directly at the seam (zero black divider bar), tightly cropped around the card table with **automatic ease-in → hold → ease-out zoom (`1.35x–1.50x`)** via `Get-CardTableZoomFilter` in [video_effects.ps1](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/.agents/scripts/video_effects.ps1) whenever the dealer picks, flips, or arranges cards — then smoothly zooms out for the full-table cashout reaction, with an optional compact floating green payout badge (`+CA$X WON`) on the hit.
 
 ### 2. `9:16` Full-Frame IRL / Comedy Cut *(Best for Mandatory 50/50 IRL Balance)*
 - **Structure (`7–18s`):**
   - Full-frame `1080×1920` IRL/studio/Roobet House clip (e.g. `Rydurz and Roo House`, `Xposed Studios`, IG IRL clips).
-  - Top bold hook + `STREAMER: <Name>` badge + fast `Arial Black` punchline captions in safe zone (`~65%` height or clear of bottom 30% bar) + clearly visible yellow Roobet logo pill.
+  - Top bold hook + `STREAMER: <Name>` badge + fast `Arial Black` punchline captions in safe zone (`~65%` height or clear of bottom 30% bar) + big, clearly visible yellow Roobet logo, centered.
   - Tight cuts every `1.5–2.5s` cutting all pauses; light comedy bed only if raw audio is quiet.
 
 ### 3. `9:16` Full-Bleed Max-Win Showcase *(Best for High-Multiplier Slots & Crash)*
 - **Structure (`12–25s`, edge-to-edge `@GambleGlimpseX` / `@RoobetUpdates` style):**
-  - Top `~40%` (`y=0..768`) full-bleed facecam (`STREAMER: <Name>` pill top-left + compact `~280px` floating yellow `ROOBET` logo near the lower facecam edge + 1-line bounce captions right below it) meeting bottom `~60%` (`y=768..1920`) tightly-cropped full-bleed slot/crash grid directly at the seam (showing reels/multipliers/payout clearly with zero giant black bars) + subtle `1.06x` hit punch & compact green payout pop on the win.
+  - Top `~40%` (`y=0..768`) full-bleed facecam (`STREAMER: <Name>` pill top-left + big, clearly visible yellow `ROOBET` logo (`~420–500px` wide) centered at the seam between facecam and game + 1-line bounce captions right below it) meeting bottom `~60%` (`y=768..1920`) tightly-cropped full-bleed slot/crash grid directly at the seam (showing reels/multipliers/payout clearly with zero giant black bars) + subtle `1.06x` hit punch & compact green payout pop on the win.
 
 ---
 
@@ -37,9 +37,17 @@ Strict **`9:16` vertical Shorts (`1080×1920`) ONLY** — built around [roobet_c
 
 ### 6. Reaction Hero Takeover (`70%+ Pure Reaction` — Human Clipper Upgrade)
 - Modeled after top viral Adin / Kai / Xposed / `@GambleGlimpseX` short-form clippers (`2026-12-23` spec):
-  1. **Tight Setup + Card/Slot Reveal (`0–40%`):** Open cleanly with full-bleed `40/60` facecam-over-game stack, cut dead breaths out (`silencedetect`), push smoothly into the winning card/spin using `Get-CardTableZoomFilter` so the payout banner lands clearly, with compact `~280px` floating Roobet logo & 1-line bounce caption right above the seam.
+  1. **Tight Setup + Card/Slot Reveal (`0–40%`):** Open cleanly with full-bleed `40/60` facecam-over-game stack, cut dead breaths out (`silencedetect`), push smoothly into the winning card/spin using `Get-CardTableZoomFilter` so the payout banner lands clearly, with a big, clearly visible centered Roobet logo (`~420–500px` wide) & 1-line bounce caption near the seam.
   2. **Hero Takeover Switch:** Right after the win banner pops, expand the facecam (`~48–52%` height, `y=0..960`) with **3 escalating step punch-ins (`+12% → +18% → +25%`)**, meeting a tight close-up of the payout/co-host reaction (`y=960..1920`, zero dead black bars!) plus a crisp floating green payout pill (`+ CA$ ... WON`).
   3. **Human Polish Layer:**
      - **Impact SFX (`-16 dB` under voice):** Airy whooshes on transitions + sub-bass impact drops (`82Hz → 32Hz`) locked to the win pop and final peak scream.
      - **2-Frame Impact Flash & Shake:** Micro white brightness pulse (`0.06s`) + damped `±10px` shake (`sin/exp`) on the loudest exclamation (`BANG!!`).
      - **Bounce Captions:** Short `1–4` word Hormozi-style pop lines with `\fscx118\fscy118 → 100` micro-bounce and yellow/green highlight words.
+
+---
+
+## 16:9 Horizontal Templates (Supported — Updated 2026-12-24)
+- **When to use:** the original `16:9` source already shows the facecam, the game, and the Roobet logo cleanly — keep it horizontal, no need to chop the facecam and the game.
+- **Structure (`11–25s`, `1920×1080`):** full-frame horizontal clip, bold 1-line subtitles in a safe spot that never covers the face, the game result, or the Roobet logo; visible streamer name; crop/cover unreadable bottom promo or legal text; hook in the first `1.5–2s`; cut dead air; end right on the peak reaction or win.
+- **Testing:** alternate 16:9 and 9:16 posts, compare **video views**, and double down on the format that wins.
+- **9:16 logo reminder:** on every `9:16` template above, the original yellow Roobet logo must be **big, clearly visible, and centered in the middle** (`~420–500px` wide), replacing the old compact `~260–300px` size.

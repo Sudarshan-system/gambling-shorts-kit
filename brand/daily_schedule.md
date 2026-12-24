@@ -5,27 +5,48 @@ Target Goal: **1,000 followers + 100K+ views** by **end of January 2027** (follo
 
 ---
 
-## Daily Schedule (`Days 1–14: 3–4 Spaced Posts/Day`)
-> **50/50 Mix Rule:** Roughly half **IRL / funny Roobet moments**, half **classic slot / table win clips** (never dump clips back-to-back).
+## ACTIVE 7-Day Sprint Schedule (Dec 24–31, 2026)
+> **Active sprint:** from **Thu Dec 24** through **Thu Dec 31, 2026**, this sprint table is the active plan and takes priority over the general daily schedule below. All times are **IST**. Every video caption still needs `@Roobet`; replies are text-only (never quote or reply with your own clips).
 
-| Time (`IST`) | Block | Exact Actions |
-|---|---|---|
-| **9:00 – 9:15 AM** | **Storage Cleanup & Queue Check** | Clear clips `> 24h` via [cleanup_clips.ps1](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/.agents/scripts/cleanup_clips.ps1) (or say `"posted"` after uploading) and check today's 50/50 IRL vs slot balance. |
-| **4:00 – 5:00 PM** | **Post #1 + Reply Round (`15 min`)** | Upload **Clip #1** (`0–1` hashtag, unique hook + end question, `@Roobet`). Never post in dead `1–6 AM IST` windows. |
-| **5:30 – 6:30 PM** | **Scout & Batch Edit** | Grab `2–3` unposted high-ceiling clips (`Drive` / Kick roster / *Mission Uncrossable 2* / celebrity blackjack — never duplicate any win). Cut tight `11–25s` GPU-upscaled `9:16` edits. |
-| **7:30 – 9:00 PM** | **Peak Window Post #2 + `10–15` Early Replies** | Post **Clip #2** into X Analytics peak blue cluster (`7:30–11:30 PM IST`). Reply within the first hour on `@Roobet`, `@Xposed`, `@AdinReports`, `@JJChizzy`, `@circusap`, `@streamrushh`, `@GambleGlimpseX` + reply back to every comment on your own clips. |
-| **10:30 – 11:30 PM** | **Late-Evening Post #3 (`>= 2h` spaced) + Engage** | Post strongest evening clip (at least `2–3h` after Post #2) in the tail of the `7:30–11:30 PM IST` active window, then mark posted files for cleanup. *(No bare brand-ad reposts; quote-post clips with commentary if sharing.)* |
-
-*(Starting **Day 15 / Jan 4 onward**, drop to **2–4 spaced posts/day** focusing strictly on top-performing formats.)*
+| Day | Clips | Mix & Format | Upload Slots (IST) | Key Focus |
+| --- | --- | --- | --- | --- |
+| Tonight (Thu Dec 24) | 2 | 1 Classic + 1 IRL | 11:00 PM, 1:30 AM | Fix bio (`@Roobet`, your ref link, `"not impersonating anyone"`), pin your `$500K` Kevin Hart clip, unrepost Spanish/promo clutter, follow 30–50 niche accounts, re-upload fixed Xposed Mission Uncrossable clip (`C$6K → C$72K`). |
+| Day 1 (Fri Dec 25) | 4 | 2 IRL + 2 Classic (2× 16:9, 2× 9:16) | 6:30 PM, 9:30 PM, 11:30 PM, 1:30 AM | Head-to-head test of 16:9 vs. 9:16 with equally strong hooks. |
+| Day 2 (Sat Dec 26) | 5 | 2–3 IRL + 2–3 Classic (split 16:9 / 9:16) | 4:00 PM, 7:00 PM, 9:30 PM, 11:30 PM, 1:30 AM | Catch weekend US streamer hype fast (fresh Xposed / high-roller reactions). |
+| Day 3 (Sun Dec 27) | 5 | 2–3 IRL + 2–3 Classic | 4:00 PM, 7:00 PM, 9:30 PM, 11:30 PM, 1:30 AM | 6:00 PM IST weekly audit fires here: compare 16:9 vs. 9:16 video views, cut weak hooks, pick your winning format. |
+| Day 4 (Mon Dec 28) | 6 | 3 IRL + 3 Classic (70%+ winning format) | 1:30 PM, 4:30 PM, 7:00 PM, 9:30 PM, 11:30 PM, 1:30 AM | Double down on whichever format and hook style won Days 1–3. |
+| Day 5 (Tue Dec 29) | 6–8 | 50/50 IRL + Classic | Every 2–2.5 hrs from 12:00 PM–2:00 AM | Only step up to 7–8 clips if Days 1–4 views are rising; otherwise hold at 6 and tighten opening 2 seconds. |
+| Day 6 (Wed Dec 30) | 6–8 | 50/50 IRL + Classic | Every 2–2.5 hrs from 12:00 PM–2:00 AM | Reply to every comment on your clips + hit every `@Roobet` post early to compound reach. |
+| Day 7 (Thu Dec 31) | 6–8 | Best high-stakes + funniest IRL clips | Heavy in 9:30 PM–2:00 AM (NYE US traffic) | Final wrap-up: run a full 7-day audit here and write your winning format, best IST slots, and top hooks permanently into Antigravity before your week ends. |
 
 ---
 
+## Daily Schedule (US Peak Strategy — Updated 2026-12-24, Approved by Destroyer)
+> **50/50 Mix Rule:** Roughly half **IRL / funny Roobet moments**, half **classic slot / table win clips** (never dump clips back-to-back).
+> **Posting Windows (`IST`):** **Primary `9:30 PM – 2:00 AM`** (US peak evening). **Secondary `6:30 PM – 9:00 PM`** and **`2:00 AM – 4:30 AM`**.
+> **Spacing:** at least **`2–3 hours`** between posts.
+> **Volume Ramp:** start at **`4–6` clips/day**, scale gradually to **`8–10`/day** and up to **`15`/day** only while video views hold (campaign max `15–20`/day).
+> **Formats:** test both **`16:9` horizontal** (when the source already shows facecam, game, and Roobet logo) and **`9:16` vertical** (big centered yellow Roobet logo); double down on whichever earns more video views.
+
+| Time (`IST`) | Block | Exact Actions |
+|---|---|---|
+| **9:00 – 9:15 AM** | **Storage Cleanup & Queue Check** | Clear clips `> 24h` via [cleanup_clips.ps1](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/.agents/scripts/cleanup_clips.ps1) (or say `"posted"` after uploading) and check today's 50/50 IRL vs slot balance and 16:9 vs 9:16 split. |
+| **3:00 – 6:00 PM** | **Scout & Batch Edit** | Grab `4–6` unposted high-ceiling clips (`Drive` / Kick roster / IRL Roobet clips — never duplicate any win). Cut tight `11–25s` edits in `16:9` or `9:16`. |
+| **6:30 – 9:00 PM** | **Secondary Window — Post #1 + Reply Round** | Post **Clip #1** (`0–1` hashtag, unique hook + end question, `@Roobet`). Reply early on `@Roobet`, `@Xposed`, `@AdinReports`, `@JJChizzy`, `@circusap`, `@streamrushh`, `@GambleGlimpseX` + reply back to comments on your own clips. |
+| **9:30 – 11:30 PM** | **Primary Window — Post #2 (`2–3h` after #1) + `10–15` Early Replies** | Post **Clip #2** into the US peak evening window. Keep replying within the first hour of big-account posts. |
+| **12:00 – 2:00 AM** | **Primary Window — Post #3 (`2–3h` after #2)** | Post **Clip #3** (alternate IRL/funny vs classic, and 16:9 vs 9:16). |
+| **2:00 – 4:30 AM** | **Secondary Window — Post #4 (`2–3h` after #3)** | Post **Clip #4** only if awake. For `5–6` posts/day, add slots inside these windows while keeping `2–3h` spacing. Then mark posted files for cleanup. *(No bare brand-ad reposts. Text-only replies are fine; never quote or reply with your own clips.)* |
+
+*(Scale gradually to **`8–10` posts/day** and up to **`15`/day** only while video views hold, keeping the same windows, `2–3h` spacing, and 50/50 mix.)*
+
+---
 ## Weekly Rhythm & Analytics Loop
 - **Batch Days (`Every 2–3 days`):** Edit `5–7` tight `7–25s` clips in one session so daily posting takes under 15 minutes.
-- **Analytics Audit (`Every 7–10 days` — first check Dec 28–30):** Compare in X Analytics across our `9:16` Shorts:
-  1. `9:16` Card-Table Zoom / Debate hooks vs standard `9:16` Stacked gameplay cuts
-  2. `9:16` IRL / celebrity / meme Shorts vs classic slot/table wins
-  3. `7–15s` rapid punch cuts vs `18–25s` story cuts
+- **Analytics Audit (`Every 7–10 days` — first check Dec 28–30):** Compare in X Analytics across our posts:
+  1. `16:9` horizontal vs `9:16` vertical (by video views)
+  2. `9:16` Card-Table Zoom / Debate hooks vs standard `9:16` Stacked gameplay cuts
+  3. IRL / celebrity / meme clips vs classic slot/table wins
+  4. `7–15s` rapid punch cuts vs `18–25s` story cuts
   Double down on top outliers and cut weak styles.
 
 ---
@@ -40,9 +61,10 @@ Target Goal: **1,000 followers + 100K+ views** by **end of January 2027** (follo
 - [x] **Evening Post #1 (`7:25 PM IST`):** Posted [`slotessentials_goose_24k_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/slotessentials_goose_24k_v01.mp4) (`24.20s`, `9:16`, `1080p60` Reaction Hero Takeover — `slotessentials` `CA$20` -> `CA$24,542.00` `x60` Wild on *Goose on the Loose*) & cleaned on `2026-12-23`.
 - [x] **Evening Post #2 (`1:18 AM IST`, `2026-12-24`):** Posted [`ruiners_theman_13k_v01.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/ruiners_theman_13k_v01.mp4) (`20.70s`, `9:16` full-bleed `39/61` `@GambleGlimpseX`-style human edit, raw audio, `$1.20 -> $13,845.12` non-super bonus) & cleaned on `2026-12-24`.
 - [x] **Thu `2026-12-24` (`xposed_snoop_47k_v02.mp4`):** Posted (`2135857986207719743`, duplicate `2136121697434824959` noted — deleted raw/render files `341.3 MB` freed so it never repeats).
-- [ ] **Thu `2026-12-24` (`10:30–11:15 PM IST` peak window or Fri `7:30 PM IST` if cooldown `< 2h`):** Upload [`xposed_uncrossable_48k_v02.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/xposed_uncrossable_48k_v02.mp4) (`25.10s`, `9:16` `1080p60` + custom cover) with a **varied question caption** (0 `"bro..."`, 0–1 hashtag, `@Roobet`). Say `"posted"` once live.
+- [x] **Thu `2026-12-24` (`11:00 PM IST` Sprint Slot #1):** Posted [`xposed_uncrossable_48k_v03.mp4`](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/renders/xposed_uncrossable_48k_v03.mp4) (`Created 2026-12-24 11:04:27 PM IST`, `24.70s`, `9:16` `1080p60` + `430px` big logo + cover) — Xposed `C$6,000` -> `C$48,000.00` cashout dodging `C$72,000.00` skull on *Mission Uncrossable* — & cleaned (`2026-12-24 23:27 IST`).
+- [ ] **Thu `2026-12-24` (`1:30 AM IST` Sprint Slot #2 — `IRL`):** Source, edit, QA, and upload `1` fresh **IRL / funny Roobet clip** (`>= 2h` after `11:27 PM IST`).
 
 ### 7-Day Reset Plan (`Dec 24–31, 2026` — Live Audit Fixes)
 - [ ] **Clean Profile Now (100% Campaign Compliant):** Keep **`https://roobet.com/?ref=glimpsex`**, **`@Roobet`**, and **`not impersonating anyone`** in bio per non-negotiable [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md) (drop unposted `Roulette` mention only), unrepost the 5 brand/giveaway ads (`@RoobetES` etc.), and **pin a "Best of Betrocity" thread** (`2134619850051887340` -> `2134710651360813443` -> `2134300435095879885`).
 - [ ] **Reply & Network Fix (`15–25/day`):** Reply first to **`@aanthonyyy_c`** (commented twice!) and **`@MaxxiClips`**, follow `20–30` niche accounts this week, and drop crisp spell-checked replies within 1h on `@Roobet`, `@Xposed`, `@AdinReports`, `@JJChizzy`, `@circusap`, `@streamrushh`, `@GambleGlimpseX`.
-- [ ] **Content Cadence:** `2–3` **unique** high-ceiling clips daily into **`7:30–11:30 PM IST`** peak cluster + weekly Top 3 wins recap/poll, then compare views on Dec 31 vs `2–9`.
+- [ ] **Content Cadence:** `4–6` **unique** high-ceiling clips daily (50/50 IRL/funny vs classic wins, `2–3h` apart) across **`6:30–9:00 PM`**, **`9:30 PM–2:00 AM`**, and **`2:00–4:30 AM IST`**; scale to `8–10`/day and up to `15`/day only while video views hold + weekly Top 3 wins recap/poll, then compare views on Dec 31 vs `2–9`.

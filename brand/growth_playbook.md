@@ -5,7 +5,7 @@ Source: Creator-provided *Complete Beginner's Guide to Growing @Betrocity*, reco
 
 ## ⚠️ Campaign Compliance Overrides (Important)
 Where the beginner guide differs from Roobet's official X campaign rules in [roobet_campaign.md](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/brand/roobet_campaign.md), **Roobet's rules win** so views aren't disqualified:
-1. **No Quote-Tweeting / Alt-Reply Farming:** Do **not** quote-tweet or reply with videos from alt accounts to drive views. Only main video post views count for Roobet payouts. Genuine organic comments/replies on Roobet posts and other casino creators' posts are fine, and game-question replies should say `"Find the game on Roobet"` or `"[Game] is on Roobet"`.
+1. **No Quoting or Replying with Your Own Videos / No Alt Accounts:** Never quote or reply **with your own videos** from `@Betrocity`, and never use alt accounts to quote, reply, or boost views. Views gained that way are inorganic and get removed. Only main video post views count for Roobet payouts. Genuine organic comments/replies on Roobet posts and other casino creators' posts are fine, and game-question replies should say `"Find the game on Roobet"` or `"[Game] is on Roobet"`.
 2. **`@Roobet` & Bio Requirements:** Always include `@Roobet` in **every** video post caption (not optional), and keep both `@Roobet` and your referral link (`https://roobet.com/?ref=glimpsex`) + `"not impersonating anyone"` in the bio.
 
 ---
@@ -48,11 +48,11 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
   - `"$6 to $39,294 in 10 seconds with zero multis — how does that happen on @Roobet?"`
 
 ## 6. Posting Schedule & Cadence
-- **Daily Target (`Dec 24 onward`):** **`2–3` unique clips/day** **spaced `>= 2–3 hours` apart** (never duplicate a win!). No bare promo/giveaway reposts — quote-post clips with commentary instead.
-- **Target audience windows (X Analytics Active Times):** Primary peak cluster **`7:30 PM – 11:30 PM IST`**, secondary **`4:00 – 5:00 PM IST`** (avoid dead `1–6 AM IST` windows).
+- **Daily Target (`Dec 24 onward`):** start at **`4–6` unique clips/day** (50/50 IRL/funny vs classic wins), **spaced `2–3 hours` apart**, scaling gradually to **`8–10`/day** and up to **`15`/day** only while video views hold (never duplicate a win!). No bare promo/giveaway reposts. Text-only organic replies from `@Betrocity` are fine; never quote or reply with your own clips.
+- **Target audience windows (US peak, IST):** Primary **`9:30 PM – 2:00 AM IST`**; secondary **`6:30 PM – 9:00 PM IST`** and **`2:00 AM – 4:30 AM IST`**.
 
 ## 7. Daily Growth & Engagement Routine (`60–90m` total)
-- Pick `2–3` high-ceiling unposted clips (`>= 8/10` reaction/stakes/celebrity/trending) → cut tight `11–25s` GPU-upscaled `9:16` edits → write varied question-ended captions → space uploads into peak windows → drop **`15–25` early niche replies** + reply back to every comment on your own posts.
+- Pick `2–3` high-ceiling unposted clips (`>= 8/10` reaction/stakes/celebrity/trending) → cut tight `11–25s` GPU-upscaled `16:9` or `9:16` edits → write varied question-ended captions → space uploads into peak windows → drop **`15–25` early niche replies** + reply back to every comment on your own posts.
 - Run a **weekly "Top 3 wins of the week" recap/poll** and review X Analytics on Dec 31 vs `2–9` impression baseline.
 
 ## 8. Safety, Age & Monetization Reality

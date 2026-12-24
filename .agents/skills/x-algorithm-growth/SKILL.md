@@ -63,7 +63,7 @@ Small accounts get an explicit discovery window — **only if used right**:
 
 ## 4. Pre-Post Checklist (Run Before Every X Upload)
 
-- [ ] **Native video `> 10.0s`** (`11–25s` ideal), full-bleed `9:16`, Frame 1 visual hook visible in first `1–2s` (`NotDwelledWeight` defense), zero boxy/AI template look.
+- [ ] **Native video `> 10.0s`** (`11–25s` ideal), full-bleed `9:16` (big centered Roobet logo) or `16:9`, Frame 1 visual hook visible in first `1–2s` (`NotDwelledWeight` defense), zero boxy/AI template look.
 - [ ] **Unique, casual human tweet copy** (never repeated wording from recent posts; **zero URLs**; no `"like & comment"` engagement bait).
 - [ ] **Conversation / Share trigger:** End caption with a natural reaction, question, or shareable disbelief to invite replies (`+5.0`) / copy-link shares (`+20.0`).
 - [ ] **Timing gap:** At least **`2+ hours`** since your last original post (target peak active windows for your audience).
@@ -91,9 +91,9 @@ Verified against X Premium specs and `xai-org/x-algorithm` (`BLUE_BADGE_SUBSCRIP
 2. **Use the 1-Hour Edit Window (`Up to 5 Edits`) & Never Duplicate Clips:**
    - Immediately fix any caption/game mismatch or typo within 1 hour of posting. Never re-upload the same clip twice (verified live audit: posting the `$47,250` Snoop win twice 17.5h apart dropped impressions to `6` and `2`), and never repeat `"bro... 💀"` openers across posts (**ban `"bro..."` + `💀`**; use **`0–1` hashtag max** + end with a genuine discussion **question**).
 3. **Clean Profile & Feed Signal (Obeying `roobet_campaign.md` Non-Negotiables):**
-   - Keep **`@Roobet`**, **`https://roobet.com/?ref=glimpsex`**, and **`not impersonating anyone`** in the X bio (mandatory campaign requirements — NEVER remove them). Drop unposted game claims (`Roulette`), pin your **"Best of Betrocity"** showcase thread, and never bare-repost brand ads/giveaways (`quote-post` clips with commentary if sharing).
-4. **Match Audience Active Hours (`7:30–11:30 PM IST` Cluster):**
-   - Post `2–3` unique clips/day strictly in active audience windows (`~4:30 PM`, `7:30–9:00 PM`, `10:30–11:30 PM IST`, spaced `>= 2h` apart) — never in dead `1–6 AM IST` windows.
+   - Keep **`@Roobet`**, **`https://roobet.com/?ref=glimpsex`**, and **`not impersonating anyone`** in the X bio (mandatory campaign requirements — NEVER remove them). Drop unposted game claims (`Roulette`), pin your **"Best of Betrocity"** showcase thread, and never bare-repost brand ads/giveaways. Text-only organic replies are fine; never quote or reply with your own clips, and never use alt accounts (Roobet campaign rule).
+4. **Match Audience Active Hours (US Peak, IST):**
+   - Post `4–6` unique clips/day (50/50 IRL/funny vs classic wins), scaling gradually to `8–10`/day and up to `15`/day only while video views hold, in the primary window `9:30 PM–2:00 AM IST` and secondary windows `6:30–9:00 PM IST` and `2:00–4:30 AM IST`, spaced `2–3h` apart.
 5. **1080p Native Video Output & Media Studio Covers:**
    - Upload **`1080×1920` (`9:16`)**, `H.264 High@4.1`, `bt709`, closed GOP, **`8–12 Mbps` VBR** (`-crf 14 -maxrate 12M -bufsize 24M`, `< 16 GB`), **`AAC-LC 320 kbps 48kHz`**, strictly `> 10s` (`11–25s` ideal, auto-loops `< 60s`).
    - Optionally use **X Media Studio** (`pro.x.com`) to attach a crisp `1080×1920` (`< 5 MB`) custom cover frame and **schedule** spaced posts (`>= 2h` apart).
