@@ -78,3 +78,23 @@ Small accounts get an explicit discovery window — **only if used right**:
 | `< 100` views, `0–1` likes | Failed `AuthorColdStart` Thompson Sampling in first 2h / `< 200` Home impressions; weak Frame 1 or scroll-past (`NotDwelled`) | Stronger first `2s` hook, full-bleed visual, more relatable/shocking caption, post in peak hours |
 | `100–300` views, decent likes, stops | `0` replies/copy-link shares (`+5.0`/`+20.0`) or `<= 10s` video missing `MinVideoDurationMs` (`10_000`) | Make clips `11–25s`, invite natural debate/comments in tweet text, avoid back-to-back posting |
 | Suddenly flat across all posts | `botmaker` `COPYPASTA_SPAM` (repetitive captions/replies), `SPAM_HIGH_RECALL` (bad URL in tweet/pin), or `agatha` blocks/reports | Check if any link was tweeted/pinned, vary all copy 100%, engage naturally to rebuild `user-cred-v2` trust |
+
+---
+
+## 6. X Premium Strategy & Video Output Overrides (`Active 1-Week Sprint: Dec 24–31, 2026`)
+
+Verified against X Premium specs and `xai-org/x-algorithm` (`BLUE_BADGE_SUBSCRIPTION_LEVELS` -> `has_blue_badge`):
+
+1. **Weaponize the Reply Boost to Permanently Raise `user-cred-v2` PageRank:**
+   - Paid tier prioritizes replies in comment threads under big accounts (`@Roobet`, `@Xposed`, `@Cabrzy`, `@Drake`).
+   - Spend the 7 days dropping **`15–20` original, witty replies/day** right as big casino/Roobet posts go live so viewers actually see them, follow `@Betrocity`, and turn on mutual follow weighting (`+15.0` boost) + raise your `user-cred-v2` mass **permanently** (survives after week ends).
+2. **Use the 1-Hour Edit Window (`Up to 5 Edits`):**
+   - Immediately fix any caption/game mismatch or typo within 1 hour of posting rather than leaving dead cold-start friction up (`NotDwelled` defense).
+3. **1080p Native Video Output & Media Studio Covers:**
+   - Upload **`1080×1920` (`9:16`)**, `H.264 High@4.1`, `bt709`, closed GOP, **`8–12 Mbps` VBR** (`-crf 14 -maxrate 12M -bufsize 24M`, `< 16 GB`), **`AAC-LC 320 kbps 48kHz`**, strictly `> 10s` (`11–25s` ideal, auto-loops `< 60s`).
+   - Optionally use **X Media Studio** (`pro.x.com`) to attach a crisp `1080×1920` (`< 5 MB`) custom cover frame and **schedule** spaced posts (`>= 2h` apart) into peak IST/US windows.
+4. **Long-Post (`25,000` Char) Restraint & Original Content Rewards Safety:**
+   - Never bloat clip tweets into essays — keep **`1–2` mobile-first lines (`~80–200` chars)** above `"Show more"`, expanding slightly (`~280–400` chars) only if a multi-hand blackjack twist needs quick setup.
+   - Premium does **NOT** exempt you from `botmaker`: keep **zero URLs** in clip tweets (`SPAM_HIGH_RECALL`), **zero copypasta** (`COPYPASTA_SPAM`), and **zero engagement asks** (`"like & repost"` hurts Original Content Rewards eligibility).
+5. **Creator Analytics Audit Loop:**
+   - Check X Premium Analytics after every `2h` cold-start window (`7200s`) for impressions, profile visits, likes, and video engagement to double down on top performers immediately.

@@ -17,8 +17,8 @@ Date: 2026-12-18
 - Maintain compliance: payout counts **video views only** (not text tweets or replies).
 
 ## Current Status
-- **0 posts**, **1 follower**, **4 following** on `@Betrocity` (just started December 2026).
-- X bio updated with referral link (`https://roobet.com/?ref=glimpsex`) and `"NOT impersonating anyone !!"` (`@Roobet` placement in visible bio lines `(unconfirmed — hidden behind Show more or not added yet)`).
+- **X Premium Active (1-week window starting `2026-12-24`):** Unlocked blue badge / Reply Boost, 1-hour Edit Post (`5` edits), `25,000`-char posts, Media Studio (`1080p` native video + custom covers + native scheduling), and Advanced X Analytics.
+- **Early growth phase** on `@Betrocity` (`December 2026`): bio updated with referral link (`https://roobet.com/?ref=glimpsex`) and `"NOT impersonating anyone !!"` (`@Roobet` placement in visible bio lines `(unconfirmed — hidden behind Show more or not added yet)`).
 - Prior mobile clipping history/results on other platforms: `(unconfirmed)`.
 
 ## Struggles

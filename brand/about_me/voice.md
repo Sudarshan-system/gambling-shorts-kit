@@ -8,7 +8,7 @@ Date: 2026-12-18
 - Creator chats in English and occasional Hinglish (`"link nahi diya tha"`), while public X copy uses casual X-native English `(unconfirmed: whether Hinglish hooks are ever wanted on X)`.
 
 ## Patterns & Phrases to Use
-- **Caption Formula:** `Hook + Result + Emotion + optional CTA` — keep under **2 lines**, include **`@Roobet`** on all Roobet clips, and use **2–4 hashtags max** (`#Roobet #CasinoWins #Blackjack #Slots`).
+- **Caption Formula:** `Hook + Result + Emotion + optional reply trigger` — on Premium, stay under **1–2 mobile lines (`~80–220` chars)** before `"Show more"` (only use up to `~300–400` chars when a crazy twist needs setup), always include **`@Roobet`**, put **0 external links**, and never repeat copypasta phrasing across posts (`0–2` hashtags max; none needed when `@Roobet` + keywords read cleaner).
 - `"bro really..."`
 - `"$6 spin turned into $39,294 with ZERO multis 💀"` / `"$X to $Y in 10 seconds on @Roobet"`
 - `"This $12 spin just ruined the house"`

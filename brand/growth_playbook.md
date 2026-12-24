@@ -35,15 +35,20 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
 - Keep original audio clean + crisp (`music: false` on gameplay; optional very low music bed only on silent IRL cuts).
 - End with `"Follow for more"` or a sharp, clean cut.
 
-## 5. X Caption Formula & Hashtags
-- **Formula:** `Hook + Result + Emotion + optional CTA` — keep under **2 lines**, raw/casual, always including **`@Roobet`** and **`2–4` relevant hashtags max** (`#Roobet #CasinoWins #Blackjack #Slots`).
+## 5. X Caption Formula & Premium Overrides (`Dec 24–31 Week Active`)
+- **Formula:** `Hook + Result + Emotion + optional reply hook` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"`, raw/casual, always including **`@Roobet`** and **`0` external links**.
+- **Premium Perks to Use Now:**
+  - **1-Hour Edit Window (`5 edits`):** Immediately patch any typo or game-title mismatch within the first hour.
+  - **Reply Boost Sprint (`+` Permanent `user-cred-v2` Growth):** Prioritize `15–20` original human replies/day under `@Roobet`, `@Xposed`, and trending *Mission Uncrossable 2* posts while replies rank near the top.
+  - **Native `1080p` + Media Studio (`pro.x.com`):** Upload `1080×1920` H.264 High@L4.1 (`8–12 Mbps` target, `AAC 320 kbps 48kHz`, `bt709`), optionally pairing a clean `1080×1920` cover frame & native scheduling (`>= 2h` apart).
+  - **Analytics Audit:** Review Premium impressions/video metrics after every `2h` cold-start window (`7200s`).
 - **Examples:**
-  - `"$6 spin turned into $39,294 with ZERO multis on @Roobet 💀 #Roobet #Slots"`
-  - `"Bro really hit $500k while Kevin Hart is sitting right there on @Roobet 😭 #Roobet #Blackjack"`
-  - `"This $12 spin just ruined the house on @Roobet 🔥 #Roobet #CasinoWins"`
+  - `"told xposed 'you die on 72' and he still risked C$48,000 on @Roobet 😭💀"`
+  - `"Bro really hit $500k while Kevin Hart is sitting right there on @Roobet 😭"`
+  - `"This $12 spin just ruined the house on @Roobet 🔥"`
 
 ## 6. Posting Schedule & Cadence
-- **First 14 days:** `3–4` posts/day **spaced `>= 2–3 hours` apart** (so each clears the 2h `AuthorColdStart` window and avoids `AuthorDiversity` decay dropping post #2 to `62.5%`). Up to 15–20/day max per Roobet campaign, ~50/50 IRL vs classic gameplay.
+- **First 14 days:** `3–4` posts/day **spaced `>= 2–3 hours` apart** (schedule natively via X Premium if away during peak windows so each clears the 2h `AuthorColdStart` test without `AuthorDiversity` decay). Up to 15–20/day max per Roobet campaign, ~50/50 IRL vs classic gameplay.
 - **After day 14:** `2–4` posts/day sustainable.
 - **Target posting windows:** `11:00 AM – 1:00 PM`, `6:00 PM – 9:00 PM`, `11:00 PM – 1:00 AM` (always post at least 1 clip in the evening).
 
