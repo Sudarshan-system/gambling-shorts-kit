@@ -18,8 +18,12 @@ Date: 2026-12-18
 - **Big Text Style:** **Thick black outline** with subtle hard drop shadow so titles stay 100% readable over flashy slot gameplay and IRL footage.
 
 ## Cover Frames (Thumbnails) & Captions
-- **Cover / Frame 1:** Full-bleed streamer facecam + full-bleed gameplay from Frame 1 (let the X tweet caption carry the big hook text instead of giant black letterbox bars; optional brief compact floating pop on the hit moment only).
-- **Captions:** **ON** · **1-line (1–4 words per beat)** · **word-by-word `#F7C830` / `#22C55E` highlight** · placed right below the big centered Roobet logo near the seam between facecam and game (`y ≈ 700..760` on `1080×1920`, just above the seam so neither face, logo, gameplay, nor X controls are covered).
+- **First `0–3 Seconds` Engagement Priority (Updated `2026-12-25`):** The opening `0–3s` is the single highest-impact part of every clip (prevents instant scroll-past `NotDwelled` and drives muted-autoplay retention + replies):
+  - Cut straight into peak live stakes, conflict, or reaction — **zero** static buildup, slow pre-spins, or dead pauses (`<= 0.08s` breath max).
+  - Trigger **live stakes context (`$500 -> $6,794.77` / multiplier) AND the first caption line right at `t = 0.00s`** (zero blank frames at Frame 1) so muted mobile viewers immediately understand the stakes before tapping sound.
+  - Pair visual tension (`human reaction + stakes UI`) with fast `1.0–1.5s` beat changes while still **never spoiling the outcome** (open-loop curiosity).
+- **Cover / Frame 1:** Full-bleed streamer facecam + full-bleed gameplay from Frame 1 (let the X tweet caption + subtle top stakes eyebrow carry the open loop instead of giant black letterbox bars; optional brief compact floating pop on the hit moment only).
+- **Captions:** **ON** · **1-line (1–4 words per beat)** · **word-by-word `#F7C830` / `#22C55E` highlight** · placed cleanly below the big centered Roobet logo near the seam (`y ≈ 760..845` on `1080×1920`, so neither face, logo, gameplay, nor bottom X controls are covered).
 
 ## Sound & Pace
 - **Music:** `false` by default on gameplay clips (keep streamer + slot audio clean; optional low-volume hype/comedy bed only on silent IRL/meme cuts).

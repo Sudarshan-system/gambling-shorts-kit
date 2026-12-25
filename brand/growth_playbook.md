@@ -26,7 +26,7 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
 4. Short over-the-top player reaction clips
 
 - **Ideal Length for X:** **`11–25 seconds`** (strictly **`> 10s`** to satisfy `MinVideoDurationMs = 10_000` for `vqv_eligible` in `xai-org/x-algorithm`, keeping completion rate high; go longer only if the payoff story truly justifies it).
-- **2–3s Hook Rule:** A clear `"wow"` moment / stake / curiosity spike MUST hit inside the **first 2–3 seconds**.
+- **First `0–3s` Engagement Priority (Updated `2026-12-25`):** The opening few seconds decide whether the clip spreads (`NotDwelled` defense + `AuthorColdStart`). Always start right on live stakes/conflict (`<= 0.08s` before speech/action), show **stakes + caption immediately at `t = 0.00s`** for muted scrollers (never leave Frame 1 without text/stakes), switch beats every `1.0–1.5s` inside `0–3s`, and cut all slow pre-hit warmup.
 
 ## 4. Editing Formula
 - Open immediately with the exciting moment or quick teaser.
@@ -36,7 +36,7 @@ Where the beginner guide differs from Roobet's official X campaign rules in [roo
 - End with `"Follow for more"` or a sharp, clean cut.
 
 ## 5. X Caption Formula & Premium Overrides (`Dec 24–31 Week Active`)
-- **Formula:** `Varied Hook + Real Moment/Stakes + End Question` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"`, always **`@Roobet`**, **`0–1` hashtag max** (`0` preferred), **`0` external links**, **no `"bro... 💀"` repetition**, and spell-check streamer names (`Xposed`, never `"expose"`).
+- **Formula:** `Short Open-Loop Hook + Stakes + 2–3 Word Question` — keep **1 quick-read mobile line (`~75–135` chars, <1.5s skim)** above `"Show more"`, always **`@Roobet`**, **`0–1` hashtag max** (`0` preferred), **`0` external links**, **never spoil the outcome/ending** (leave the viewer wanting to see whether they hit, cash, or bust without fake claims or `"Wait till the end"` clichés), **no `"bro... 💀"` repetition**, no em dashes, and spell-check streamer names (`Xposed`, never `"expose"`).
 - **Premium Perks to Use Now:**
   - **1-Hour Edit Window (`5 edits`):** Immediately patch any typo or game-title mismatch within the first hour.
   - **Reply Boost Sprint (`+` Permanent `user-cred-v2` Growth):** Drop **`15–25` original, spell-checked replies/day** within 1h on `@Roobet`, `@Xposed`, `@AdinReports`, `@JJChizzy`, `@circusap`, `@streamrushh`, and `@GambleGlimpseX`, follow `20–30` niche accounts/week, and always reply back to commenters on your own clips.

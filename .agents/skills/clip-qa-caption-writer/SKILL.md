@@ -22,7 +22,7 @@ If any fact can't be verified from the video, say **"unverified"** and ask. Neve
 ## Step 2 - Pre-post QA checklist
 Mark each PASS / FAIL / UNVERIFIED:
 - [ ] Caption facts (streamer, game, payout, currency) match the video exactly
-- [ ] First 1.5-2 s opens on motion, reaction, or stakes (no static dead air)
+- [ ] **First `0-3 s` maximizes engagement:** opens immediately on live stakes/motion/reaction (`t = 0.00 s` shows stakes + first subtitle beat immediately for muted scrollers, zero `> 0.08 s` dead air or pre-win warmup) without spoiling the ending
 - [ ] The win/payoff is clearly shown; clip is cohesive
 - [ ] Duration > 10 s (11-25 s ideal)
 - [ ] Subtitles/on-screen text readable; streamer name visible in the video
@@ -43,9 +43,9 @@ Use `GEMINI.md` section 5 (presentation, editing, green flags, red flags). In th
 ## Step 3 - Write 3 captions
 Each caption must:
 - Include **@Roobet**
-- Use the verified streamer, game, and payout/currency exactly
-- Use a **different** hook angle each time: (1) stakes-first, (2) decision/debate question, (3) reaction/absurdity
-- Be 1-2 mobile lines (~80-220 characters), casual X-native English, end with a natural question
+- Use the verified streamer, game, and stakes/currency accurately — **never spoil the final outcome/bomb/punchline** (create an open psychological curiosity loop around the unresolved decision or turning point so viewers must watch the clip to see what happens; avoid robotic `"Wait till the end"` phrasing)
+- Use a **different** psychological hook angle each time: (1) unfinished stakes tension, (2) saying-vs-doing / warning ignored, (3) impulse / reaction suspense
+- Be 1 short, instant-read mobile line (~75-135 characters, <1.5s skim, no em dashes), casual X-native English, ending with a snap 2-4 word choice question
 - Have no links, 0-1 hashtag, no "bro..." + skull emoji, no "guaranteed/easy money", no repeated wording from recent posts
 
 ## Step 4 - Output format

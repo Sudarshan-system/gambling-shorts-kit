@@ -8,11 +8,12 @@ Date: 2026-12-18
 - Creator chats in English and occasional Hinglish (`"link nahi diya tha"`), while public X copy uses casual X-native English `(unconfirmed: whether Hinglish hooks are ever wanted on X)`.
 
 ## Patterns & Phrases to Use
-- **Caption Formula:** `Varied Hook + Real Moment/Stakes + Reply Question` — keep **1–2 mobile lines (`~80–220` chars)** above `"Show more"` (never repeat identical templates), always include **`@Roobet`**, put **0 external links**, use **`0–1` hashtag max** (`0` preferred), end with a natural discussion **question** (`"Would you have doubled here?"`) to drive replies, and always spell-check streamer names (`Xposed`, never `"expose"`).
+- **Caption Formula:** `Short Open-Loop Hook + Stakes + 2–3 Word Choice Question` — keep **1 short mobile line (`~75–135` chars, under 1.5s read)** above `"Show more"` (never repeat identical templates), always include **`@Roobet`**, put **0 external links**, use **`0–1` hashtag max** (`0` preferred), end with a snap discussion **question** (`"Cash or click?"`) to drive replies, and always spell-check streamer names (`Xposed`, never `"expose"`).
+- **Psychological Curiosity Rule (Never Spoil the Ending — Approved 2026-12-25):** Never reveal the final win, bomb, cashout result, or punchline in the caption. Keep it fast to scan while creating an unresolved tension loop (`look where the mouse goes`, ignored advice, `what happens next`) so viewers feel forced to watch to find out (`videoQualityView` + `dwellTime`). Never fake facts or use robotic `"Wait till the end"` cliché lines.
 - **Hook Angles to Rotate (Zero Repetition):**
-  1. Stakes-first: `"$6 to $39,294 in 10 seconds with zero multis — how does that happen on @Roobet?"`
-  2. Decision / Debate Question: `"Would you have cashed C$48,000 here or clicked one more lane on @Roobet?"`
-  3. Celebrity / Table Shock: `"Kevin Hart watching Xposed push a $500,000 double down live on @Roobet — fold or ride?"`
+  1. Visual Curiosity Pointer: `"$6,794.77 on @Roobet and Bryce Hall screaming \"100% cash\"... look where Rydurz's mouse goes. Cash or click?"`
+  2. Words-vs-Action Contradiction: `"He said \"I'm cashing\" 5 times at $6,794.77 on @Roobet... ignore his words and watch his mouse. Cash or greed?"`
+  3. Next-Click Impulse Suspense: `"Bryce Hall begged \"100% cash\" at $6,794.77 on @Roobet Towers. Watch what happens on $13,045.96. Cash or push?"`
 - Game-question comment replies:
   - `"Find the game on Roobet"`
   - `"[Game] is on Roobet"`

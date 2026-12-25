@@ -103,7 +103,7 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 ### 5a. Presentation on X
 - **16:9 horizontal:** only when the source already shows the facecam, the game, and the Roobet logo. Keep it full frame, no black bars added, no chopping. Test 16:9 against 9:16 and double down on whichever earns more video views.
 - **9:16 vertical:** facecam on top, game on bottom, filling the frame edge to edge. **Original yellow Roobet logo big, clearly visible, and centered in the middle** between facecam and game (like Instagram), ~420-500px wide (~40-45% of frame width).
-- **Opening 1.5-2 s:** start on motion, a reaction, or the stakes (bet size, multiplier, tense moment). No static intro, title card, black frame, or dead air.
+- **Opening 0–3 s (Highest Engagement Priority):** start immediately at `t = 0.00 s` on peak live stakes, conflict, or reaction — zero static intro, title card, black frame, slow pre-win warmup, or `> 0.08 s` dead air. Show readable stakes (`bet -> potential`) + the first caption line right at `0.00 s` for muted autoplay scrollers, with a clear beat shift inside the first `1.0–1.5 s`.
 - **Pacing:** a visual change (cut, punch-in, caption change, meme beat) every 1.5-2.5 s. Total 11-25 s (always over 10 s).
 - **Audio/energy:** keep the streamer's real reaction and game audio clear and loud enough; no dead silence; music only low under quiet IRL/meme cuts.
 - **Subtitles:** bold, high-contrast (white or Roobet yellow with thick black outline), 1 line, 1-4 words per beat, large enough to read on a phone, placed where they don't cover the face, the logo, the game result, or the bottom ~30% of a 9:16 frame.
