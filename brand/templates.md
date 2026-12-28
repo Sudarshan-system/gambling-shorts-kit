@@ -9,18 +9,18 @@ Date: 2026-12-22
 
 ### 1. `9:16` Full-Bleed Card-Table Action Zoom *(Best for Blackjack / Baccarat / Live Dealer)*
 - **Structure (`7–25s`, edge-to-edge `@GambleGlimpseX` style):**
-  1. **Full-Bleed Facecam (`y=0..768`, top `40%`):** Edge-to-edge facecam + compact `STREAMER: <Name>` pill top-left (`y=24`) + big, clearly visible centered yellow `ROOBET` logo (`~420–500px` wide, `~40–45%` of frame width, w/ soft shadow, centered at the seam) + 1-line `#F7C830` bounce captions right beneath (`y≈705..760`). *(Let the X tweet caption carry the big text hook instead of adding black header bars.)*
+  1. **Full-Bleed Facecam (`y=0..768`, top `40–42%`):** Edge-to-edge facecam + **centered white ALL-CAPS hook pill on solid black rounded rectangle** placed up or down according to the clip (clear of face & logo, see `brand/assets/hook-box-reference.png` — never tucked in the far top-left corner) + big, clearly visible centered yellow `ROOBET` logo (`~420–500px` wide, `~40–45%` of frame width, w/ soft shadow, centered at the seam) + 1-line `#FFFFFF`/`#F7C830`/`#EF4444` bounce captions right beneath (`y≈815..895`).
   2. **Full-Bleed Table Viewport (`y=768..1920`, bottom `60%`):** Meets the facecam directly at the seam (zero black divider bar), tightly cropped around the card table with **automatic ease-in → hold → ease-out zoom (`1.35x–1.50x`)** via `Get-CardTableZoomFilter` in [video_effects.ps1](file:///C:/Users/SUDARSHAN/OneDrive/box/Editing%20Project/.agents/scripts/video_effects.ps1) whenever the dealer picks, flips, or arranges cards — then smoothly zooms out for the full-table cashout reaction, with an optional compact floating green payout badge (`+CA$X WON`) on the hit.
 
 ### 2. `9:16` Full-Frame IRL / Comedy Cut *(Best for Mandatory 50/50 IRL Balance)*
 - **Structure (`7–18s`):**
   - Full-frame `1080×1920` IRL/studio/Roobet House clip (e.g. `Rydurz and Roo House`, `Xposed Studios`, IG IRL clips).
-  - Top bold hook + `STREAMER: <Name>` badge + fast `Arial Black` punchline captions in safe zone (`~65%` height or clear of bottom 30% bar) + big, clearly visible yellow Roobet logo, centered.
+  - Centered white ALL-CAPS hook pill on solid black rounded rectangle (placed up or down per clip, clear of face & logo, see `brand/assets/hook-box-reference.png`) + fast `Montserrat ExtraBold` punchline captions in safe zone (`~65%` height or clear of bottom 30% bar) + big, clearly visible yellow Roobet logo, centered.
   - Tight cuts every `1.5–2.5s` cutting all pauses; light comedy bed only if raw audio is quiet.
 
 ### 3. `9:16` Full-Bleed Max-Win Showcase *(Best for High-Multiplier Slots & Crash)*
 - **Structure (`12–25s`, edge-to-edge `@GambleGlimpseX` / `@RoobetUpdates` style):**
-  - Top `~40%` (`y=0..768`) full-bleed facecam (`STREAMER: <Name>` pill top-left + big, clearly visible yellow `ROOBET` logo (`~420–500px` wide) centered at the seam between facecam and game + 1-line bounce captions right below it) meeting bottom `~60%` (`y=768..1920`) tightly-cropped full-bleed slot/crash grid directly at the seam (showing reels/multipliers/payout clearly with zero giant black bars) + subtle `1.06x` hit punch & compact green payout pop on the win.
+  - Top `~40–42%` (`y=0..806`) full-bleed facecam (with **centered white ALL-CAPS hook pill on solid black rounded rectangle** placed up or down according to the clip, big centered yellow `ROOBET` logo `~420–500px` wide at the seam, and 1-line bounce captions right below it) meeting bottom `~58–60%` (`y=806..1920`) tightly-cropped full-bleed slot/crash grid directly at the seam (showing reels/multipliers/payout clearly with zero giant black bars) + subtle `1.06x` hit punch & compact green payout pop on the win.
 
 ---
 
