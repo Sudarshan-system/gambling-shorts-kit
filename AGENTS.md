@@ -3,7 +3,7 @@
 Owner: Destroyer | Account: **@Betrocity** on X | Timezone: **IST (Asia/Kolkata, UTC+5:30)**
 Loaded automatically by Antigravity for this workspace (directory rule file). Keep it short; details live in `brand/` and `.agents/skills/`.
 
-> **First-Run Confirmation for New Repo Users:** If someone other than **Destroyer / `@Betrocity`** downloads, forks, or opens this repo for their own account, **ask them to confirm FIRST** before applying the personal account rules below (the `Blackjack / Live Game Shows / funny-IRL` focus, ~50/50 mix, official channels `Xposed / Cabrzy / Doug`, banned creators `SteveWillDoIt / Togi (Toggi) / Lacy / Mister7ee / ksir`, `9:16`-only lock, `40–60s / 50–70s / 60–90s` durations, referral link, and IST schedule). Ask which game niche, creators, format, duration, timezone, and referral link they want before editing or creating clips.
+> **First-Run Confirmation for New Repo Users:** If someone other than **Destroyer / `@Betrocity`** downloads, forks, or opens this repo for their own account, **ask them to confirm FIRST** before applying the personal account rules below (**Big Slots** main game, ~50/50 classic Slot wins vs funny/IRL Roobet moments, Blackjack/Live Game Shows as backup only, official channels `Xposed / Cabrzy / Doug` + Drive / `Rydurz` from Drive only, banned creators `SteveWillDoIt / Togi (Toggi) / Lacy / Mister7ee / ksir`, `9:16`-only lock, `40–50s / 60–90s / 40–60s` durations, referral link, and IST schedule). Ask which game niche, creators, format, duration, timezone, and referral link they want before editing or creating clips.
 
 ## 0. Read order & priority (highest wins)
 1. **Roobet campaign rules** - `brand/roobet_campaign.md` (official rules; **never violate or suggest removing them**).
@@ -19,19 +19,20 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - Paid on **original video views only**. Text posts, replies, and reposts do not count. Every decision optimizes for real video views on original posts.
 
 **Formats**
-- Campaign allows 16:9 or 9:16, **but `@Betrocity` is locked to `9:16` vertical ONLY** (approved by Destroyer, 2026-12-28): facecam on top, game on bottom, **original yellow Roobet logo big, clearly visible, and centered in the middle** (~420-500px wide, ~40-45% of the 1080px frame width), per `brand/design.md`.
+- Campaign allows 16:9 or 9:16, **but `@Betrocity` is locked to `9:16` vertical ONLY** (approved by Destroyer, 2026-12-28): facecam on top, slot gameplay cropped and zoomed on the bottom, **original yellow Roobet logo big, clearly visible, and centered on the seam** (`420-500px` wide, ~40-45% of the 1080px frame width), never covering the face or win banner, per `brand/design.md`.
 - **Edits are required:** subtitles, on-screen text, speed-ups, pacing, cuts. The clip must stay cohesive, make sense, and **show the win**.
 - Comedy/memes are encouraged to make clips scroll-stopping, but keep the balance: the game, the reaction, and the win must still be the content.
 
-**Content mix & official sources (updated 2026-12-29)**
-- **Content focus:** **Roobet Blackjack, Live Game Shows (`Crazy Time`, `Monopoly Live`, `Roulette`, `Ice Fishing`), and funny/IRL Roobet moments** (reaction, rage, bet-gone-wrong, chat moment).
-- **50/50 balance:** keep uploads **~50/50 funny/IRL vs classic wins**.
-- **Official YouTube channels:** **`Xposed`** (`https://www.youtube.com/@XposedLIVE`), **`Cabrzy`** (`https://www.youtube.com/@cabrzy`), **`Doug`** (`https://www.youtube.com/@DougGamblesIRL`). Skip Rydurz on YouTube (no official channel); fan and highlight channels are not allowed.
-- **No rival casinos:** skip any clip promoting **Stake, Thrill, Gamdom, Rollbit, Shuffle**, or other competing casinos.
+**Game focus & official sources (updated 2026-12-29)**
+- **Main game:** **Big Slots bonuses** (bonus buys, big multipliers, max wins), **live spins only** where the streamer reacts as it happens.
+- **50/50 balance:** keep uploads **~50/50 classic Slot wins vs funny/IRL Roobet moments** (rage, reactions, bet-gone-wrong, chat moments), as the Roobet campaign requires. Funny/IRL clips should still be **slots-related when possible**.
+- **Occasional backup only:** **Blackjack and Live Game Shows** (`Crazy Time`, `Monopoly Live`, `Roulette`, `Ice Fishing`) are allowed **only as an occasional backup** when no good slot clip exists.
+- **Official sources only:** **`Xposed`** (`https://www.youtube.com/@XposedLIVE`), **`Cabrzy`** (`https://www.youtube.com/@cabrzy`), **`Doug`** (`https://www.youtube.com/@DougGamblesIRL`) on YouTube, plus the **official Roobet campaign Google Drive**. **Rydurz from Drive only** (no official YouTube channel; fan and highlight channels are not allowed).
+- **No rival casinos:** skip any clip promoting **Stake, Thrill, Gamdom, Rollbit, Shuffle, Rainbet**, or other competing casinos.
 - **Live reactions only:** never use replay/commentary clips where the streamer is re-watching an old win after it happened.
 
 **Volume & spacing**
-- Campaign allows **up to 15-20 videos/day** per account, spaced out. **`@Betrocity` target:** **4-6 clips/day** (~50/50 funny/IRL vs classic wins), **2-3 hours apart**. Never dump clips back-to-back.
+- Campaign allows **up to 15-20 videos/day** per account, spaced out. **`@Betrocity` target:** **4-6 clips/day** (~50/50 classic Slot wins vs funny/IRL), **2-3 hours apart** in IST peak windows (**12:00 PM**, and **6:30 PM to 2:00 AM IST**). Never dump clips back-to-back.
 - Never spam or recycle the same clips/reactions. Check `brand/posted_log.md` before choosing a clip; never re-upload a clip that was already posted.
 
 **Captions & bio**
@@ -57,7 +58,7 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 ## 2. X growth rules for @Betrocity
 **What is right**
 - Original native video posts, each clip unique, hook in the first 1.5-2 s (motion, reaction, or stakes - no static dead air).
-- Target length (updated 2026-12-29): **`40-60 s`** for funny/IRL, **`50-70 s`** for Blackjack (**`40-50 s`** single quick hand), **`60-90 s`** for Live Game Shows and big bonus rounds.
+- Target length (updated 2026-12-29): **`40-50 s`** for a single quick bonus, **`60-90 s`** for a big bonus with full build-up, **`40-60 s`** for funny/IRL.
 - Clean, bold, readable captions/subtitles; crop unreadable bottom promo clutter.
 - Casual, human, spell-checked copy: varied hook + real stakes + a natural question at the end. Name the streamer correctly (**Xposed**, never "expose").
 - Early, genuine replies under @Roobet and big casino accounts; reply back to commenters on your own clips.
@@ -69,17 +70,16 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - Promising wins or "guaranteed / easy money / risk free". Entertainment only; never target underage audiences.
 
 **Posting windows (IST)**
-- **Primary (US evening peak): 9:30 PM - 2:00 AM IST.**
-- Secondary: **6:30 PM - 9:00 PM IST** and **2:00 AM - 4:30 AM IST** (late night only if Destroyer is awake).
-- These are the official windows (approved by Destroyer, 2026-12-24); `brand/daily_schedule.md` follows them.
-- Space posts 2-3 hours apart inside these windows.
+- **Peak windows (updated 2026-12-29): `12:00 PM IST`, and `6:30 PM - 2:00 AM IST`** (US evening peak `9:30 PM - 2:00 AM IST` inside that evening block).
+- Secondary late night: **2:00 AM - 4:30 AM IST** (only if Destroyer is awake).
+- Space posts **2-3 hours apart** inside these windows (`4-6` clips/day).
 
 **Pre-post check (every clip)**
-1. Watch/inspect the video: streamer name (NOT on banned list, official channel, live reaction, no rival casino promo), **exact game**, bet, **exact payout and currency** ($, C$, CA$).
+1. Watch/inspect the video: streamer name (NOT on banned list, official channel or official Drive / Rydurz from Drive only, live reaction, no rival casino promo including Rainbet), **exact game**, bet, multiplier, **exact payout and currency** ($, C$, CA$).
 2. Caption matches the video exactly, contains `@Roobet`, tells viewers to find the game on Roobet, and is not a repeat of recent captions.
-3. First 1.5-2 s has motion/reaction/stakes; win is visible; logo visible; no unreadable clutter.
-4. Format is **`9:16` vertical** (facecam top, game bottom, big centered `420-500px` Roobet logo); duration matches `40-60 s` (funny/IRL), `50-70 s` (Blackjack; `40-50 s` single hand), or `60-90 s` (Live Game Shows/big bonuses); clip not in `posted_log.md`.
-5. Planned time is in a posting window and 2-3 h after the last post.
+3. First 1.5-2 s has ragebait hook + motion/reaction/stakes; win is visible; logo visible; no unreadable clutter.
+4. Format is **`9:16` vertical** (facecam top, slot gameplay cropped & zoomed bottom, big centered `420-500px` Roobet logo); duration matches `40-50 s` (single quick bonus), `60-90 s` (big bonus with full build-up), or `40-60 s` (funny/IRL); clip not in `posted_log.md`.
+5. Planned time is in a posting window (`12:00 PM` or `6:30 PM-2:00 AM IST`) and 2-3 h after the last post.
 6. If a mistake is posted, X Premium allows edits within **1 hour**; after that, tell Destroyer the options instead of acting.
 
 **Organic reply strategy**
@@ -89,7 +89,7 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - Never reply or quote with your own clip.
 
 ## Active sprint (Dec 24-31, 2026)
-- From **Thu Dec 24 to Thu Dec 31, 2026**, use `brand/daily_schedule.md` for upload slots (IST), prioritizing the **2026-12-29 rules** (`Blackjack / Live Game Shows / funny-IRL`, ~50/50 mix, official channels `@XposedLIVE / @cabrzy / @DougGamblesIRL`, `9:16` only, `40-60s / 50-70s / 60-90s`, `4-6` clips/day, `2-3 h` spacing). Roobet campaign rules still win over everything.
+- From **Thu Dec 24 to Thu Dec 31, 2026**, use `brand/daily_schedule.md` for upload slots (IST), prioritizing the **2026-12-29 rules** (**Big Slots** main game, ~50/50 classic Slot wins vs funny/IRL Roobet moments, Blackjack/Live Game Shows backup only, official channels `@XposedLIVE / @cabrzy / @DougGamblesIRL` + Drive / `Rydurz` from Drive only, `9:16` only, `40-50s / 60-90s / 40-60s`, `4-6` clips/day, `2-3 h` spacing in `12:00 PM` and `6:30 PM-2:00 AM IST`). Roobet campaign rules still win over everything.
 
 ## 3. Skills to use (in `.agents/skills/`)
 | Ask | Skill |
@@ -109,16 +109,16 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 ## 5. How clips should look and be edited for X
 
 ### 5a. Presentation on X
-- **9:16 vertical ONLY (`1080×1920 @ 60fps`):** facecam on top, game on bottom, filling the frame edge to edge. **Original yellow Roobet logo big, clearly visible, and centered in the middle** between facecam and game (like Instagram), ~420-500px wide (~40-45% of frame width).
-- **Opening 0–3 s (Highest Engagement Priority):** start immediately at `t = 0.00 s` on peak live stakes, conflict, or reaction — zero static intro, title card, black frame, slow pre-win warmup, or `> 0.08 s` dead air. Show readable stakes (`bet -> potential`) in the centered white-on-black hook pill (`brand/assets/hook-box-reference.png`) + the first caption line right at `0.00 s` for muted autoplay scrollers, with a clear beat shift inside the first `1.0–1.5 s`.
-- **Pacing:** a visual change (cut, punch-in, caption change, meme beat) every 1.5-2.5 s. Duration **`40-60 s`** (funny/IRL), **`50-70 s`** (Blackjack; **`40-50 s`** single quick hand), or **`60-90 s`** (Live Game Shows / big bonuses).
-- **Audio/energy (light polish):** keep the streamer's real reaction and game audio loud and crisp; layer subtle riser + 808 sub-drop/SFX on big hits; censor F-bombs **in captions only** (no harsh bleeps needed).
-- **Subtitles:** bold, high-contrast (`Montserrat ExtraBold` / `Black`, ~74-82px, white or Roobet yellow/green with thick black outline), 1 line, 1-4 words per beat, placed cleanly below the logo near the seam where they don't cover the face, the logo, the game result, or the bottom ~30% of a 9:16 frame.
+- **9:16 vertical ONLY (`1080×1920 @ 60fps`):** facecam on top, slot gameplay cropped and zoomed on the bottom, filling the frame edge to edge. **Original yellow Roobet logo big, clearly visible, and centered on the seam** (`420-500px` wide, ~40-45% of frame width), never covering the face or win banner.
+- **Opening 0–3 s (Highest Engagement Priority):** start immediately at `t = 0.00 s` with a **ragebait hook** in the first 2 s on peak live stakes, conflict, or reaction — zero static intro, title card, black frame, slow pre-win warmup, or `> 0.08 s` dead air. Show readable stakes (`bet -> potential`) in the centered white-on-black hook pill (`brand/assets/hook-box-reference.png`) + the first caption line right at `0.00 s` for muted autoplay scrollers, with a clear beat shift inside the first `1.0–1.5 s`.
+- **Pacing:** a visual change (cut, punch-in, caption change, meme beat) every 1.5-2.5 s. Duration **`40-50 s`** (single quick bonus), **`60-90 s`** (big bonus with full build-up), or **`40-60 s`** (funny/IRL). Cut dead spins and waiting, but keep the bonus trigger, build-up, reveal, and full reaction.
+- **Audio/energy (light polish):** keep the streamer's real reaction and game audio loud and crisp; layer subtle riser + 808 sub-drop / light win SFX on big hits; censor F-bombs **in captions only** (no harsh bleeps needed).
+- **Subtitles:** bold, high-contrast (`Montserrat ExtraBold` / `Black`, ~74-82px, white or Roobet yellow/green with thick black outline), 1 line, 1-4 words per beat, **every bet, multiplier, and win amount verified against the frames**, placed cleanly below the logo near the seam where they don't cover the face, the logo, the win banner, or the bottom ~30% of a 9:16 frame.
 - **Streamer name** visible in the video and spelled correctly in the caption.
 
 ### 5b. Editing for X
 - Bold, clean subtitles synced to speech (F-bombs censored in text only).
-- Cut dead air, pauses, loading screens, and filler.
+- Cut dead spins, dead air, pauses, loading screens, and filler; keep bonus trigger, build-up, reveal, and full reaction.
 - Speed up slow stretches (spins, waiting) but keep the win and reaction at natural speed so they land.
 - Meme/comedy beats to make it scroll-stopping, balanced with showing the game, reaction, and win.
 - **Fake-out edits:** build tension (near miss, "is it going to hit?"), then reveal. Never fake a result that didn't happen.
@@ -127,17 +127,17 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 - Keep it cohesive: the clip must make sense from start to finish.
 
 ### 5c. Green flags (what makes a Roobet fan-channel clip pop on X)
-- Instant hook in the first 1.5-2 s.
-- Big money swing, huge multiplier, crazy near-miss, rage, bet-gone-wrong, or over-the-top live reaction on **Roobet Blackjack, Live Game Shows, or funny/IRL Roobet moments**.
+- Instant ragebait hook in the first 1.5-2 s.
+- Big money swing, huge multiplier, bonus buy, max win, rage, bet-gone-wrong, or over-the-top live reaction on **Big Slots** (or funny/IRL Roobet slots moments; Blackjack/Live Game Shows only as occasional backup).
 - Real, loud human reaction; win clearly visible with the payout readable.
 - Sharp 1080p60 image, readable subtitles, big centered yellow Roobet logo.
-- Accurate, varied caption with @Roobet and a natural question at the end.
-- Fresh live clip from official channels (**Xposed `@XposedLIVE`, Cabrzy `@cabrzy`, Doug `@DougGamblesIRL`**) or approved Roobet sources, never posted before.
-- Posted in a peak window, 2-3 h after the previous post.
+- Accurate, varied caption with `@Roobet`, telling viewers to find the game on Roobet, and a natural question at the end.
+- Fresh live clip from official sources (**Xposed `@XposedLIVE`, Cabrzy `@cabrzy`, Doug `@DougGamblesIRL`**, or official Roobet campaign Drive / **Rydurz from Drive only**), never posted before.
+- Posted in a peak window (`12:00 PM` or `6:30 PM-2:00 AM IST`), 2-3 h after the previous post.
 
 ### 5d. Red flags / what NOT to do
-- Clipping banned creators (**SteveWillDoIt, Togi/Toggi, Lacy, Mister7ee, ksir `@ksir_bets`**), fan/highlight channels, rival casino promos (**Stake, Thrill, Gamdom, Rollbit, Shuffle**), or replay/commentary clips.
-- Rendering `16:9` horizontal clips or clips outside `40-60s` (funny/IRL), `50-70s` / `40-50s` (Blackjack), or `60-90s` (Live Game Shows / big bonuses) targets.
+- Clipping banned creators (**SteveWillDoIt, Togi/Toggi, Lacy, Mister7ee, ksir `@ksir_bets`**), Rydurz from YouTube, fan/highlight channels, rival casino promos (**Stake, Thrill, Gamdom, Rollbit, Shuffle, Rainbet**), or replay/commentary clips.
+- Rendering `16:9` horizontal clips or clips outside `40-50s` (single quick bonus), `60-90s` (big bonus), or `40-60s` (funny/IRL) targets.
 - Caption names the wrong game, streamer, payout, or currency vs the video.
 - Static or slow intro, dead air at the start or end.
 - Missing or tiny Roobet logo on 9:16.
