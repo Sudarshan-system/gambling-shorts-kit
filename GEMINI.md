@@ -48,6 +48,11 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - No sponsorships or deals with other casinos, crypto, or competing brands. Roobet exclusive. Never tag or mention competing brands.
 - If the account ever passes 10k followers, tell Roobet staff first.
 
+### Banned streamers (left Roobet)
+- Never source, edit, or caption clips of: **SteveWillDoIt**, **Togi (Toggi)**, **Lacy**, **Mister7ee**, **ksir (`@ksir_bets`)** — even old footage that shows Roobet.
+- Before picking any clip, check the streamer against this list and skip it if they match.
+- Also skip any `stevewilldoit_*` file in Drive or `renders/`.
+
 ## 2. X growth rules for @Betrocity
 **What is right**
 - Original native video posts, each clip unique, hook in the first 1.5-2 s (motion, reaction, or stakes - no static dead air).

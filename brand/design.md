@@ -42,6 +42,11 @@ Date: 2026-12-18
 - Never use slow drifting zooms or generic stock-photo filler people.
 - Never steal other clippers' edits, cycle identical clips, or show competing casino/crypto brands.
 
+## Banned streamers (left Roobet)
+- Never source, edit, or caption clips of: **SteveWillDoIt**, **Togi (Toggi)**, **Lacy**, **Mister7ee**, **ksir (`@ksir_bets`)** — even old footage that shows Roobet.
+- Before picking any clip, check the streamer against this list and skip it if they match.
+- Also skip any `stevewilldoit_*` file in Drive or `renders/`.
+
 ## Creator Notes (Updated Rules)
 - **2026-12-19:** Fill the 9:16 vertical height (~90% of `1080×1920`, keeping top header ~110px and bottom trim ~60px) instead of large black bars; crop game slots tightly to strip half-cut balance/spin UI; fix overexposed monitor glare on facecams with highlight roll-off curves, subtle denoise, and CAS sharpening; encode crisp masters (`-crf 15`).
 - **2026-12-20:** For live-dealer Blackjack IRL event layouts (`KevinHartEvent1.mp4`), keep top facecam inside `1538,52` (`346×224`) to exclude the purple OBS border, keep facecam red highlights slightly tamed (`colorbalance=rh=-0.03`) instead of warming shadows during red studio flashes, and crop table above `y=852` (`890×712` at `308,140`) to keep all bet circles, dealer/guest, and cards crisp without clipped side usernames or the bottom social bar.
