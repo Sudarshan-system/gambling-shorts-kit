@@ -14,6 +14,12 @@ Date: 2026-12-18
   1. Visual Curiosity Pointer: `"$6,794.77 on @Roobet and Bryce Hall screaming \"100% cash\"... look where Rydurz's mouse goes. Cash or click?"`
   2. Words-vs-Action Contradiction: `"He said \"I'm cashing\" 5 times at $6,794.77 on @Roobet... ignore his words and watch his mouse. Cash or greed?"`
   3. Next-Click Impulse Suspense: `"Bryce Hall begged \"100% cash\" at $6,794.77 on @Roobet Towers. Watch what happens on $13,045.96. Cash or push?"`
+- **Question-Post Comment Triggers (Updated 2026-12-29 — Rotate Daily):**
+  1. **Forced Choice (A vs B):** Ask a blunt 2-option call viewers can't resist arguing (`"Cash $741 or buy another $275 spin? Be honest."`).
+  2. **Loss-Aversion Trigger:** Put the dollar amount they already *had* on the line (`"Would you really throw back $550 of profit for ONE extra spin?"`).
+  3. **Ego / Skill Check (Soft Ragebait):** Let commenters feel smarter than the streamer (`"Is this the worst Blackjack decision you've seen this week, or actually genius?"`).
+  4. **Unfinished Regret Question:** Open on a mistake/hesitation before the payoff (`"How fast are you quitting if your $200 buy does nothing by spin 5?"`).
+  5. **Social-Proof / Personal Poll:** Invite quick personal answers (`"Honest question: biggest slot buy you'd still feel fine losing in 10 seconds?"`).
 - Game-question comment replies:
   - `"Find the game on Roobet"`
   - `"[Game] is on Roobet"`

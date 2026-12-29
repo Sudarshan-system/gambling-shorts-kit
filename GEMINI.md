@@ -27,7 +27,7 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - **Main game:** **Big Slots bonuses** (bonus buys, big multipliers, max wins), **live spins only** where the streamer reacts as it happens.
 - **50/50 balance:** keep uploads **~50/50 classic Slot wins vs funny/IRL Roobet moments** (rage, reactions, bet-gone-wrong, chat moments), as the Roobet campaign requires. Funny/IRL clips should still be **slots-related when possible**.
 - **Occasional backup only:** **Blackjack and Live Game Shows** (`Crazy Time`, `Monopoly Live`, `Roulette`, `Ice Fishing`) are allowed **only as an occasional backup** when no good slot clip exists.
-- **Official sources only:** **`Xposed`** (`https://www.youtube.com/@XposedLIVE`), **`Cabrzy`** (`https://www.youtube.com/@cabrzy`), **`Doug`** (`https://www.youtube.com/@DougGamblesIRL`) on YouTube, plus the **official Roobet campaign Google Drive**. **Rydurz from Drive only** (no official YouTube channel; fan and highlight channels are not allowed).
+- **Official sources only (YouTube ONLY — updated 2026-12-29):** ALWAYS source clips from **YouTube** official channels: **`Xposed`** (`https://www.youtube.com/@XposedLIVE`), **`Cabrzy`** (`https://www.youtube.com/@cabrzy`), **`Doug`** (`https://www.youtube.com/@DougGamblesIRL`). Do **NOT** silently fall back to Google Drive if YouTube is blocked — stop and tell Destroyer so he can download locally or provide the YT clip. Fan/highlight channels and Rydurz on YouTube are not allowed.
 - **No rival casinos:** skip any clip promoting **Stake, Thrill, Gamdom, Rollbit, Shuffle, Rainbet**, or other competing casinos.
 - **Live reactions only:** never use replay/commentary clips where the streamer is re-watching an old win after it happened.
 
@@ -37,6 +37,7 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 
 **Captions & bio**
 - **Every video caption must include `@Roobet`.** Vary the wording every time (repeated templates look like spam and get suppressed).
+- **Question-format / comment-trigger captions (updated 2026-12-29):** frame captions to trigger replies using psychological curiosity/debate (loss aversion, forced binary choice, ego/contrarian ragebait, "smart or cooked?", never spoiling the outcome) and include `"Find the game on Roobet"`.
 - Bio must keep the **referral link** (`https://roobet.com/?ref=glimpsex`), **`@Roobet`**, and **"not impersonating anyone"**. Never suggest removing them.
 - No links inside post captions or replies (referral link stays in the bio). 0-1 hashtag max.
 
