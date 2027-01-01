@@ -23,10 +23,10 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 - **Edits are required:** subtitles, on-screen text, speed-ups, pacing, cuts. The clip must stay cohesive, make sense, and **show the win**.
 - Comedy/memes are encouraged to make clips scroll-stopping, but keep the balance: the game, the reaction, and the win must still be the content.
 
-**Game focus & official sources (updated 2026-12-30)**
-- **Main game:** **Big Slots bonuses** (bonus buys, big multipliers, max wins), **live spins only** where the streamer reacts as it happens.
-- **50/50 balance:** keep uploads **~50/50 classic Slot wins vs funny/IRL Roobet moments** (rage, reactions, bet-gone-wrong, chat moments), as the Roobet campaign requires. Funny/IRL clips should still be **slots-related when possible**.
-- **Occasional backup only:** **Blackjack and Live Game Shows** (`Crazy Time`, `Monopoly Live`, `Roulette`, `Ice Fishing`) are allowed **only as an occasional backup** when no good slot clip exists.
+**Game focus & official sources (updated 2026-12-31 — SLOTS ONLY)**
+- **SLOTS ONLY (hard rule, updated 2026-12-31):** Source, edit, and render **ONLY reel-based Slot clips** (**Big Slots** bonuses, bonus buys, free spins, big multipliers, max wins), **live spins only** where the streamer reacts as it happens.
+- **No non-slot games (zero exceptions unless Destroyer explicitly asks):** **NO Keno, Mines, Dice, Crash, Plinko, Towers, Mission Uncrossable, Mole Smash, Blackjack, Roulette, or Live Game Shows** (`Crazy Time`, `Monopoly Live`, `Ice Fishing`, etc.) — not even as a backup.
+- **Funny/IRL balance:** keep uploads **~50/50 classic Slot wins vs funny/rage Slot moments** (reactions, dead bonuses, bet-gone-wrong on slots, chat moments) so we stay Roobet-campaign compliant while staying **100% Slots only**.
 - **Official sources only (updated 2026-12-30):** Official channels only: **`Xposed`** (`https://www.youtube.com/@XposedLIVE`), **`Cabrzy`** (`https://www.youtube.com/@cabrzy`), **`Doug`** (`https://www.youtube.com/@DougGamblesIRL`) on YouTube, plus the **official Roobet campaign Google Drive**. **Rydurz from Drive only.** Fan/highlight channels and Rydurz on YouTube are not allowed.
 - **No rival casinos:** skip any clip promoting **Stake, Thrill, Gamdom, Rollbit, Shuffle, Rainbet**, or other competing casinos.
 - **Live reactions only:** never use replay/commentary clips where the streamer is re-watching an old win after it happened.
@@ -129,7 +129,7 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 
 ### 5c. Green flags (what makes a Roobet fan-channel clip pop on X)
 - Instant ragebait hook in the first 1.5-2 s.
-- Big money swing, huge multiplier, bonus buy, max win, rage, bet-gone-wrong, or over-the-top live reaction on **Big Slots** (or funny/IRL Roobet slots moments; Blackjack/Live Game Shows only as occasional backup).
+- Big money swing, huge multiplier, bonus buy, max win, rage, bet-gone-wrong, or over-the-top live reaction on **Slots ONLY** (no Keno, Mines, Dice, Crash, Blackjack, or Live Game Shows).
 - Real, loud human reaction; win clearly visible with the payout readable.
 - Sharp 1080p60 image, readable subtitles, big centered yellow Roobet logo.
 - Accurate, varied caption with `@Roobet`, telling viewers to find the game on Roobet, and a natural question at the end.
@@ -137,6 +137,7 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 - Posted in a peak window (`12:00 PM` or `6:30 PM-2:00 AM IST`), 2-3 h after the previous post.
 
 ### 5d. Red flags / what NOT to do
+- Clipping any **non-slot game** (**Keno, Mines, Dice, Crash, Plinko, Towers, Mission Uncrossable, Mole Smash, Blackjack, Roulette, or Live Game Shows** — **Slots ONLY**, updated 2026-12-31).
 - Clipping banned creators (**SteveWillDoIt, Togi/Toggi, Lacy, Mister7ee, ksir `@ksir_bets`**), Rydurz from YouTube, fan/highlight channels, rival casino promos (**Stake, Thrill, Gamdom, Rollbit, Shuffle, Rainbet**), or replay/commentary clips.
 - Rendering `16:9` horizontal clips or clips outside `40-50s` (single quick bonus), `60-90s` (big bonus), or `40-60s` (funny/IRL) targets.
 - Caption names the wrong game, streamer, payout, or currency vs the video.
