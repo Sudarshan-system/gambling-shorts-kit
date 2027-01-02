@@ -79,7 +79,7 @@ If any growth tip conflicts with the Roobet rules, the Roobet rules win. Never i
 1. Watch/inspect the video: streamer name (NOT on banned list, official channel or official Drive / Rydurz from Drive only, live reaction, no rival casino promo including Rainbet), **exact game**, bet, multiplier, **exact payout and currency** ($, C$, CA$).
 2. Caption matches the video exactly, contains `@Roobet`, tells viewers to find the game on Roobet, and is not a repeat of recent captions.
 3. First 1.5-2 s has ragebait hook + motion/reaction/stakes; win is visible; logo visible; no unreadable clutter.
-4. Format is **`9:16` vertical** (facecam top, slot gameplay cropped & zoomed bottom, big centered `420-500px` Roobet logo); duration matches `40-50 s` (single quick bonus), `60-90 s` (big bonus with full build-up), or `40-60 s` (funny/IRL); clip not in `posted_log.md`.
+4. Format is **`9:16` vertical** (verified `1080×1920`, `SAR 1:1`, `DAR 9:16` via `ffprobe` — always pass `setsar=1,setdar=9/16`!; facecam top, slot gameplay cropped & zoomed bottom, big centered `420-500px` Roobet logo); duration matches `40-50 s` (single quick bonus), `60-90 s` (big bonus with full build-up), or `40-60 s` (funny/IRL); clip not in `posted_log.md`.
 5. Planned time is in a posting window (`12:00 PM` or `6:30 PM-2:00 AM IST`) and 2-3 h after the last post.
 6. If a mistake is posted, X Premium allows edits within **1 hour**; after that, tell Destroyer the options instead of acting.
 
@@ -104,7 +104,7 @@ Editing skills already here: `edit`, `design-system`, `script-and-audio`, `about
 - Never post, reply, delete, repost, follow, or DM on X yourself. Draft only; Destroyer posts.
 - Whenever you tell Destroyer to post or delete a clip/tweet, give its **created/posted date & time in IST** and **where it is now** (live on X, `renders/`, `Raw Video/`, or cleaned), and whether it is posted or unposted.
 - Keep answers short and blunt-friendly: no walls of text, no generic hype, no guessed details.
-- Don't commit or push to GitHub unless Destroyer asks.
+- **Always sync clip names to GitHub (updated 2027-01-02):** Before picking any source, check `brand/posted_log.md` (and pull latest from `origin/main` when possible). Every time you finish making a clip, record its source filename/ID, streamer, game, bet/payout, and output filename in `brand/posted_log.md` and immediately push to `origin/main` via `.agents/scripts/sync_github.ps1` so nobody else makes the same clip. For non-clip edits, don't commit or push unless Destroyer asks.
 - If a request is ambiguous and the answer changes the output (referral code, daily target, format), ask one short question; otherwise make the sensible choice and say what you assumed.
 
 ## 5. How clips should look and be edited for X
